@@ -1,0 +1,507 @@
+- generic [ref=e3]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - link "RNB & Slow Sessions" [ref=e6] [cursor=pointer]:
+        - /url: "#/"
+        - img "RNB & Slow Sessions" [ref=e7]
+      - generic [ref=e8]:
+        - link "Home" [ref=e9] [cursor=pointer]:
+          - /url: "#/"
+          - text: Home
+        - link "About" [ref=e10] [cursor=pointer]:
+          - /url: "#/about"
+          - text: About
+        - link "Our Story" [active] [ref=e11] [cursor=pointer]:
+          - /url: "#/story"
+          - text: Our Story
+        - link "Events" [ref=e12] [cursor=pointer]:
+          - /url: "#/events"
+          - text: Events
+        - link "Gallery" [ref=e13] [cursor=pointer]:
+          - /url: "#/gallery"
+          - text: Gallery
+        - link "Community" [ref=e14] [cursor=pointer]:
+          - /url: "#/community"
+          - text: Community
+        - link "Contact" [ref=e15] [cursor=pointer]:
+          - /url: "#/contact"
+          - text: Contact
+      - link "Get Tickets" [ref=e16] [cursor=pointer]:
+        - /url: https://www.sounditent.com
+        - text: Get Tickets
+        - img [ref=e17]
+  - main [ref=e21]:
+    - generic [ref=e698]:
+      - navigation [ref=e699]:
+        - generic [ref=e700]:
+          - link "RNB & Slow Sessions" [ref=e701] [cursor=pointer]:
+            - /url: "#/"
+            - img "RNB & Slow Sessions" [ref=e702]
+          - generic [ref=e703]:
+            - link "Home" [ref=e704] [cursor=pointer]:
+              - /url: "#/"
+              - text: Home
+            - link "About" [ref=e705] [cursor=pointer]:
+              - /url: "#/about"
+              - text: About
+            - link "Our Story" [ref=e706] [cursor=pointer]:
+              - /url: "#/story"
+              - text: Our Story
+            - link "Events" [ref=e707] [cursor=pointer]:
+              - /url: "#/events"
+              - text: Events
+            - link "Gallery" [ref=e708] [cursor=pointer]:
+              - /url: "#/gallery"
+              - text: Gallery
+            - link "Community" [ref=e709] [cursor=pointer]:
+              - /url: "#/community"
+              - text: Community
+            - link "Contact" [ref=e710] [cursor=pointer]:
+              - /url: "#/contact"
+              - text: Contact
+          - link "Get Tickets" [ref=e711] [cursor=pointer]:
+            - /url: https://www.sounditent.com
+            - text: Get Tickets
+            - img [ref=e712]
+      - main [ref=e716]:
+        - generic [ref=e719]:
+          - paragraph [ref=e720]: EVENTS
+          - heading "Every Session is a Story" [level=1] [ref=e721]:
+            - generic [ref=e722]: Every
+            - generic [ref=e723]: Session
+            - generic [ref=e724]: is
+            - generic [ref=e725]: a
+            - generic [ref=e726]: Story
+          - paragraph [ref=e727]: Signature annual experiences and themed nights — each one crafted with emotion, culture, and unforgettable energy.
+        - generic [ref=e729]:
+          - generic [ref=e730]:
+            - paragraph [ref=e731]: SIGNATURE SESSIONS
+            - heading "Our Annual Experiences" [level=2] [ref=e732]
+          - generic [ref=e733]:
+            - generic [ref=e735]:
+              - img "Lovers & Friends" [ref=e737]
+              - generic [ref=e738]:
+                - generic [ref=e739]: FEBRUARY
+                - heading "Lovers & Friends" [level=3] [ref=e740]
+                - paragraph [ref=e741]: Annual Valentine's Experience
+                - paragraph [ref=e742]: Our signature Valentine's event — an emotionally immersive night of romantic R&B, slow dances, and nostalgic energy. Hosted every February, Lovers & Friends welcomes couples, singles, and everyone who believes in the power of love songs. The entire venue transforms into a red-themed romantic sanctuary.
+                - list [ref=e743]:
+                  - listitem [ref=e744]:
+                    - generic [ref=e745]: ●
+                    - text: Red-themed venue transformation
+                  - listitem [ref=e746]:
+                    - generic [ref=e747]: ●
+                    - text: Curated slow jam setlist all night
+                  - listitem [ref=e748]:
+                    - generic [ref=e749]: ●
+                    - text: Special Valentine's cocktails & experiences
+                  - listitem [ref=e750]:
+                    - generic [ref=e751]: ●
+                    - text: Perfect for couples, singles & friend groups
+                - link "Get Tickets" [ref=e752] [cursor=pointer]:
+                  - /url: https://www.sounditent.com
+                  - text: Get Tickets
+                  - img [ref=e753]
+            - generic [ref=e758]:
+              - img "Anniversary Celebration" [ref=e760]
+              - generic [ref=e761]:
+                - generic [ref=e762]: MAY
+                - heading "Anniversary Celebration" [level=3] [ref=e763]
+                - paragraph [ref=e764]: Celebrating Our Journey
+                - paragraph [ref=e765]: Every May, we celebrate the growth of the RNB & Slow Sessions community. The Anniversary edition features special guest DJs, collaborations, themed experiences, and surprises that honor how far we've come. It's our biggest night of the year.
+                - list [ref=e766]:
+                  - listitem [ref=e767]:
+                    - generic [ref=e768]: ●
+                    - text: Special guest DJ performances
+                  - listitem [ref=e769]:
+                    - generic [ref=e770]: ●
+                    - text: Collaborative sets and surprise appearances
+                  - listitem [ref=e771]:
+                    - generic [ref=e772]: ●
+                    - text: Community celebration and recognition
+                  - listitem [ref=e773]:
+                    - generic [ref=e774]: ●
+                    - text: Themed anniversary decor and experiences
+                - link "Get Tickets" [ref=e775] [cursor=pointer]:
+                  - /url: https://www.sounditent.com
+                  - text: Get Tickets
+                  - img [ref=e776]
+            - generic [ref=e781]:
+              - img "NYE Crossover Party" [ref=e783]
+              - generic [ref=e784]:
+                - generic [ref=e785]: DECEMBER 31
+                - heading "NYE Crossover Party" [level=3] [ref=e786]
+                - paragraph [ref=e787]: Countdown Into The New Year
+                - paragraph [ref=e788]: The most elegant way to crossover into the new year. Our NYE party combines premium nightlife energy with emotional R&B moments — a countdown experience like no other. Champagne, slow jams, and unforgettable midnight moments.
+                - list [ref=e789]:
+                  - listitem [ref=e790]:
+                    - generic [ref=e791]: ●
+                    - text: Premium countdown experience
+                  - listitem [ref=e792]:
+                    - generic [ref=e793]: ●
+                    - text: Champagne toast at midnight
+                  - listitem [ref=e794]:
+                    - generic [ref=e795]: ●
+                    - text: Curated NYE slow jam setlist
+                  - listitem [ref=e796]:
+                    - generic [ref=e797]: ●
+                    - text: Elegant dress code & upscale atmosphere
+                - link "Get Tickets" [ref=e798] [cursor=pointer]:
+                  - /url: https://www.sounditent.com
+                  - text: Get Tickets
+                  - img [ref=e799]
+            - generic [ref=e804]:
+              - img "City Editions" [ref=e806]
+              - generic [ref=e807]:
+                - generic [ref=e808]: YEAR-ROUND
+                - heading "City Editions" [level=3] [ref=e809]
+                - paragraph [ref=e810]: Taking The Sessions Across China
+                - paragraph [ref=e811]: Ongoing editions hosted across different cities in China. Each City Edition maintains the core RNB & Slow Sessions identity while embracing the unique nightlife culture of its host city. From intimate venues to grand spaces, every city gets its own Sessions experience.
+                - list [ref=e812]:
+                  - listitem [ref=e813]:
+                    - generic [ref=e814]: ●
+                    - text: Multiple cities across China
+                  - listitem [ref=e815]:
+                    - generic [ref=e816]: ●
+                    - text: Local nightlife culture integration
+                  - listitem [ref=e817]:
+                    - generic [ref=e818]: ●
+                    - text: Same core Sessions identity
+                  - listitem [ref=e819]:
+                    - generic [ref=e820]: ●
+                    - text: Expanding to new locations regularly
+                - link "View City Schedule" [ref=e821] [cursor=pointer]:
+                  - /url: "#upcoming-events"
+        - generic [ref=e822]:
+          - generic [ref=e824]:
+            - paragraph [ref=e825]: THEMED EXPERIENCES
+            - heading "Curated Nights, Unique Vibes" [level=2] [ref=e826]
+            - paragraph [ref=e827]: Each themed edition offers a unique concept, dress code, visual aesthetic, and storytelling experience
+          - generic [ref=e828]:
+            - generic [ref=e831] [cursor=pointer]:
+              - generic [ref=e832]: All White Attire
+              - img "All White Nights" [ref=e833]
+              - heading "All White Nights" [level=3] [ref=e836]
+              - paragraph [ref=e838]: An evening of pure elegance. Every guest dressed in white, the venue bathed in soft white and red lighting — a visual spectacle of unity and class.
+            - generic [ref=e841] [cursor=pointer]:
+              - generic [ref=e842]: Red & Black
+              - img "Red Room Editions" [ref=e843]
+              - heading "Red Room Editions" [level=3] [ref=e846]
+              - paragraph [ref=e848]: The entire venue transforms into a crimson sanctuary. Red lighting, red decor, red cocktails — an immersive red-themed experience from entrance to exit.
+            - generic [ref=e851] [cursor=pointer]:
+              - generic [ref=e852]: Elegant Evening
+              - img "Slow Dance Sessions" [ref=e853]
+              - heading "Slow Dance Sessions" [level=3] [ref=e856]
+              - paragraph [ref=e858]: A night dedicated to the art of the slow dance. Dim lights, smooth jams, and the kind of intimacy that only slow music can create.
+            - generic [ref=e861] [cursor=pointer]:
+              - generic [ref=e862]: Vintage Glamour
+              - img "Vintage Love Nights" [ref=e863]
+              - heading "Vintage Love Nights" [level=3] [ref=e866]
+              - paragraph [ref=e868]: Step into a time capsule of romance. Vintage decor, love letter stations, Polaroid moments — a night that feels like an old love song come to life.
+            - generic [ref=e871] [cursor=pointer]:
+              - generic [ref=e872]: All Black
+              - img "Late Night Confessions" [ref=e873]
+              - heading "Late Night Confessions" [level=3] [ref=e876]
+              - paragraph [ref=e878]: The lights go down, the music gets slower, and the confessions begin. An intimate late-night session for deep conversations and deeper connections.
+            - generic [ref=e881] [cursor=pointer]:
+              - generic [ref=e882]: 90's Throwback
+              - img "90's R&B Experience" [ref=e883]
+              - heading "90's R&B Experience" [level=3] [ref=e886]
+              - paragraph [ref=e888]: Full 90's immersion — from the fashion to the music to the vibe. Come dressed in your finest 90's R&B inspired look and relive the golden era.
+            - generic [ref=e891] [cursor=pointer]:
+              - generic [ref=e892]: Formal Attire
+              - img "Candlelight Sessions" [ref=e893]
+              - heading "Candlelight Sessions" [level=3] [ref=e896]
+              - paragraph [ref=e898]: Our most intimate experience. Hundreds of candles, acoustic R&B sets, and an atmosphere of pure emotional connection.
+        - generic [ref=e901]:
+          - generic [ref=e902]:
+            - paragraph [ref=e903]: ASIA EXPANSION
+            - heading "The Vision Goes Global" [level=2] [ref=e904]
+            - paragraph [ref=e905]: Our ambition extends far beyond our home. RNB & Slow Sessions is building toward a pan-Asian presence — bringing premium R&B nightlife to major cities across the continent. Each new city represents a new chapter in our story.
+          - generic:
+            - img "Asia expansion map"
+          - generic [ref=e906]:
+            - generic [ref=e907]:
+              - generic [ref=e908]: SHANGHAI
+              - generic [ref=e909]: ·
+            - generic [ref=e910]:
+              - generic [ref=e911]: BEIJING
+              - generic [ref=e912]: ·
+            - generic [ref=e913]:
+              - generic [ref=e914]: SHENZHEN
+              - generic [ref=e915]: ·
+            - generic [ref=e916]:
+              - generic [ref=e917]: HONG KONG
+              - generic [ref=e918]: ·
+            - generic [ref=e919]:
+              - generic [ref=e920]: TOKYO
+              - generic [ref=e921]: ·
+            - generic [ref=e922]:
+              - generic [ref=e923]: SEOUL
+              - generic [ref=e924]: ·
+            - generic [ref=e925]:
+              - generic [ref=e926]: SINGAPORE
+              - generic [ref=e927]: ·
+            - generic [ref=e929]: BANGKOK
+          - paragraph [ref=e930]: The future is slow.
+        - generic [ref=e932]:
+          - paragraph [ref=e933]: NEXT SESSION
+          - heading "2nd Anniversary" [level=2] [ref=e934]
+          - generic [ref=e936]:
+            - generic [ref=e937]:
+              - generic [ref=e938]:
+                - generic [ref=e939]: "16"
+                - generic [ref=e940]: DAYS
+              - generic [ref=e941]: ":"
+            - generic [ref=e942]:
+              - generic [ref=e943]:
+                - generic [ref=e944]: "10"
+                - generic [ref=e945]: HOURS
+              - generic [ref=e946]: ":"
+            - generic [ref=e947]:
+              - generic [ref=e948]:
+                - generic [ref=e949]: "50"
+                - generic [ref=e950]: MINUTES
+              - generic [ref=e951]: ":"
+            - generic [ref=e953]:
+              - generic [ref=e954]: "36"
+              - generic [ref=e955]: SECONDS
+          - paragraph [ref=e956]: May 30, 2026 · Shanghai
+          - link "Get Tickets" [ref=e957] [cursor=pointer]:
+            - /url: https://sounditent.com/events/5
+            - text: Get Tickets
+            - img [ref=e958]
+        - generic [ref=e963]:
+          - generic [ref=e964]:
+            - paragraph [ref=e965]: UPCOMING
+            - heading "Next Sessions" [level=2] [ref=e966]
+          - generic [ref=e967]:
+            - generic [ref=e968]:
+              - generic [ref=e969]: DATE
+              - generic [ref=e970]: EVENT
+              - generic [ref=e971]: LOCATION
+              - generic [ref=e972]: STATUS
+            - generic [ref=e974]:
+              - generic [ref=e975]: FEB 14, 2026
+              - heading "Lovers & Friends" [level=4] [ref=e977]
+              - generic [ref=e978]: Shanghai
+              - generic [ref=e980]: SOLD OUT
+              - button "Get Tickets" [disabled] [ref=e982]:
+                - text: Get Tickets
+                - img [ref=e983]
+            - generic [ref=e987]:
+              - generic [ref=e988]: APR 04, 2026
+              - heading "RNB & Slow Sessions" [level=4] [ref=e990]
+              - generic [ref=e991]: Ningbo
+              - generic [ref=e993]: SOLD OUT
+              - button "Get Tickets" [disabled] [ref=e995]:
+                - text: Get Tickets
+                - img [ref=e996]
+            - generic [ref=e1000]:
+              - generic [ref=e1001]: MAY 30, 2026
+              - heading "2nd Anniversary" [level=4] [ref=e1003]
+              - generic [ref=e1004]: Shanghai
+              - generic [ref=e1006]: ON SALE
+              - link "Get Tickets" [ref=e1008] [cursor=pointer]:
+                - /url: https://sounditent.com/events/5
+                - text: Get Tickets
+                - img [ref=e1009]
+            - generic [ref=e1013]:
+              - generic [ref=e1014]: AUG 15, 2026
+              - heading "Tour — International DJ" [level=4] [ref=e1016]
+              - generic [ref=e1017]: Shanghai
+              - generic [ref=e1019]: COMING SOON
+              - button "Get Tickets" [disabled] [ref=e1021]:
+                - text: Get Tickets
+                - img [ref=e1022]
+            - generic [ref=e1026]:
+              - generic [ref=e1027]: AUG 22, 2026
+              - heading "Tour — International DJ" [level=4] [ref=e1029]
+              - generic [ref=e1030]: Guangzhou
+              - generic [ref=e1032]: COMING SOON
+              - button "Get Tickets" [disabled] [ref=e1034]:
+                - text: Get Tickets
+                - img [ref=e1035]
+            - generic [ref=e1039]:
+              - generic [ref=e1040]: SEP 12, 2026
+              - heading "Tour — Hong Kong" [level=4] [ref=e1042]
+              - generic [ref=e1043]: Hong Kong
+              - generic [ref=e1045]: COMING SOON
+              - button "Get Tickets" [disabled] [ref=e1047]:
+                - text: Get Tickets
+                - img [ref=e1048]
+            - generic [ref=e1052]:
+              - generic [ref=e1053]: NOV 2026
+              - heading "Upcoming Session" [level=4] [ref=e1055]
+              - generic [ref=e1056]: Shanghai
+              - generic [ref=e1058]: COMING SOON
+              - button "Get Tickets" [disabled] [ref=e1060]:
+                - text: Get Tickets
+                - img [ref=e1061]
+            - generic [ref=e1065]:
+              - generic [ref=e1066]: DEC 31, 2026
+              - heading "NYE CrossOver" [level=4] [ref=e1068]
+              - generic [ref=e1069]: Shanghai
+              - generic [ref=e1071]: COMING SOON
+              - button "Get Tickets" [disabled] [ref=e1073]:
+                - text: Get Tickets
+                - img [ref=e1074]
+        - generic [ref=e1079]:
+          - img [ref=e1080]
+          - paragraph [ref=e1084]: All ticket purchases are handled through Sound It Entertainment's secure platform.
+          - link "Get tickets at sounditent.com/events/5" [ref=e1085] [cursor=pointer]:
+            - /url: https://sounditent.com/events/5
+            - text: Get tickets at sounditent.com/events/5
+            - img [ref=e1086]
+        - generic [ref=e1091]:
+          - heading "Don't Miss The Next Session" [level=2] [ref=e1092]
+          - paragraph [ref=e1093]: Every session sells out. Secure your spot early.
+          - link "Get Your Tickets" [ref=e1094] [cursor=pointer]:
+            - /url: https://www.sounditent.com
+            - text: Get Your Tickets
+            - img [ref=e1095]
+      - generic [ref=e1100]:
+        - generic [ref=e1101]:
+          - generic [ref=e1102]:
+            - link "RNB & Slow Sessions" [ref=e1103] [cursor=pointer]:
+              - /url: "#/"
+              - img "RNB & Slow Sessions" [ref=e1104]
+            - paragraph [ref=e1105]: A premium R&B nightlife experience curated for lovers of slow jams, soulful connection, and unforgettable moments.
+            - generic [ref=e1106]:
+              - link "Instagram" [ref=e1107] [cursor=pointer]:
+                - /url: https://instagram.com
+                - img [ref=e1108]
+              - link "YouTube" [ref=e1111] [cursor=pointer]:
+                - /url: https://youtube.com
+                - img [ref=e1112]
+              - link "TikTok" [ref=e1115] [cursor=pointer]:
+                - /url: https://tiktok.com
+                - img [ref=e1116]
+          - generic [ref=e1120]:
+            - heading "Quick Links" [level=4] [ref=e1121]
+            - list [ref=e1122]:
+              - listitem [ref=e1123]:
+                - link "Our Story" [ref=e1124] [cursor=pointer]:
+                  - /url: "#/story"
+              - listitem [ref=e1125]:
+                - link "Events" [ref=e1126] [cursor=pointer]:
+                  - /url: "#/events"
+              - listitem [ref=e1127]:
+                - link "Gallery" [ref=e1128] [cursor=pointer]:
+                  - /url: "#/gallery"
+              - listitem [ref=e1129]:
+                - link "Community" [ref=e1130] [cursor=pointer]:
+                  - /url: "#/community"
+              - listitem [ref=e1131]:
+                - link "Contact" [ref=e1132] [cursor=pointer]:
+                  - /url: "#/contact"
+          - generic [ref=e1133]:
+            - heading "Signature Events" [level=4] [ref=e1134]
+            - list [ref=e1135]:
+              - listitem [ref=e1136]:
+                - link "Lovers & Friends" [ref=e1137] [cursor=pointer]:
+                  - /url: "#/events"
+              - listitem [ref=e1138]:
+                - link "Anniversary Celebration" [ref=e1139] [cursor=pointer]:
+                  - /url: "#/events"
+              - listitem [ref=e1140]:
+                - link "NYE Crossover Party" [ref=e1141] [cursor=pointer]:
+                  - /url: "#/events"
+              - listitem [ref=e1142]:
+                - link "City Editions" [ref=e1143] [cursor=pointer]:
+                  - /url: "#/events"
+          - generic [ref=e1144]:
+            - heading "Contact" [level=4] [ref=e1145]
+            - list [ref=e1146]:
+              - listitem [ref=e1147]: Sound It Entertainment
+              - listitem [ref=e1148]:
+                - link "rnbnslowsessions@gmail.com" [ref=e1149] [cursor=pointer]:
+                  - /url: mailto:rnbnslowsessions@gmail.com
+              - listitem [ref=e1150]:
+                - link "+86 191 2131 7942" [ref=e1151] [cursor=pointer]:
+                  - /url: tel:+8619121317942
+              - listitem [ref=e1152]:
+                - link "@rnbn_slowsessions" [ref=e1153] [cursor=pointer]:
+                  - /url: https://instagram.com/rnbn_slowsessions
+                  - text: "@rnbn_slowsessions"
+                  - img [ref=e1154]
+            - paragraph [ref=e1158]:
+              - text: All tickets available at
+              - link "sounditent.com" [ref=e1159] [cursor=pointer]:
+                - /url: https://www.sounditent.com
+                - text: sounditent.com
+                - img [ref=e1160]
+        - paragraph [ref=e1165]: © 2025 RNB & Slow Sessions. A Sound It Entertainment Brand.
+  - contentinfo [ref=e94]:
+    - generic [ref=e95]:
+      - generic [ref=e96]:
+        - generic [ref=e97]:
+          - link "RNB & Slow Sessions" [ref=e98] [cursor=pointer]:
+            - /url: "#/"
+            - img "RNB & Slow Sessions" [ref=e99]
+          - paragraph [ref=e100]: A premium R&B nightlife experience curated for lovers of slow jams, soulful connection, and unforgettable moments.
+          - generic [ref=e101]:
+            - link "Instagram" [ref=e102] [cursor=pointer]:
+              - /url: https://instagram.com
+              - img [ref=e103]
+            - link "YouTube" [ref=e106] [cursor=pointer]:
+              - /url: https://youtube.com
+              - img [ref=e107]
+            - link "TikTok" [ref=e110] [cursor=pointer]:
+              - /url: https://tiktok.com
+              - img [ref=e111]
+        - generic [ref=e115]:
+          - heading "Quick Links" [level=4] [ref=e116]
+          - list [ref=e117]:
+            - listitem [ref=e118]:
+              - link "Our Story" [ref=e119] [cursor=pointer]:
+                - /url: "#/story"
+            - listitem [ref=e120]:
+              - link "Events" [ref=e121] [cursor=pointer]:
+                - /url: "#/events"
+            - listitem [ref=e122]:
+              - link "Gallery" [ref=e123] [cursor=pointer]:
+                - /url: "#/gallery"
+            - listitem [ref=e124]:
+              - link "Community" [ref=e125] [cursor=pointer]:
+                - /url: "#/community"
+            - listitem [ref=e126]:
+              - link "Contact" [ref=e127] [cursor=pointer]:
+                - /url: "#/contact"
+        - generic [ref=e128]:
+          - heading "Signature Events" [level=4] [ref=e129]
+          - list [ref=e130]:
+            - listitem [ref=e131]:
+              - link "Lovers & Friends" [ref=e132] [cursor=pointer]:
+                - /url: "#/events"
+            - listitem [ref=e133]:
+              - link "Anniversary Celebration" [ref=e134] [cursor=pointer]:
+                - /url: "#/events"
+            - listitem [ref=e135]:
+              - link "NYE Crossover Party" [ref=e136] [cursor=pointer]:
+                - /url: "#/events"
+            - listitem [ref=e137]:
+              - link "City Editions" [ref=e138] [cursor=pointer]:
+                - /url: "#/events"
+        - generic [ref=e139]:
+          - heading "Contact" [level=4] [ref=e140]
+          - list [ref=e141]:
+            - listitem [ref=e142]: Sound It Entertainment
+            - listitem [ref=e143]:
+              - link "rnbnslowsessions@gmail.com" [ref=e144] [cursor=pointer]:
+                - /url: mailto:rnbnslowsessions@gmail.com
+            - listitem [ref=e145]:
+              - link "+86 191 2131 7942" [ref=e146] [cursor=pointer]:
+                - /url: tel:+8619121317942
+            - listitem [ref=e147]:
+              - link "@rnbn_slowsessions" [ref=e148] [cursor=pointer]:
+                - /url: https://instagram.com/rnbn_slowsessions
+                - text: "@rnbn_slowsessions"
+                - img [ref=e149]
+          - paragraph [ref=e153]:
+            - text: All tickets available at
+            - link "sounditent.com" [ref=e154] [cursor=pointer]:
+              - /url: https://www.sounditent.com
+              - text: sounditent.com
+              - img [ref=e155]
+      - paragraph [ref=e160]: © 2025 RNB & Slow Sessions. A Sound It Entertainment Brand.

@@ -1,0 +1,344 @@
+- generic [ref=e3]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - link "RNB & Slow Sessions" [ref=e6] [cursor=pointer]:
+        - /url: "#/"
+        - img "RNB & Slow Sessions" [ref=e7]
+      - button "Toggle menu" [ref=e8] [cursor=pointer]:
+        - img [ref=e9]
+  - main [ref=e10]:
+    - generic [ref=e11]:
+      - generic [ref=e12]:
+        - generic [ref=e15]:
+          - paragraph [ref=e16]: SOUND IT ENTERTAINMENT PRESENTS
+          - heading "Where Timeless Music Meets Timeless Memories" [level=1] [ref=e17]:
+            - generic [ref=e18]: Where
+            - generic [ref=e19]: Timeless
+            - generic [ref=e20]: Music
+            - generic [ref=e21]: Meets
+            - generic [ref=e22]: Timeless
+            - generic [ref=e23]: Memories
+          - paragraph [ref=e24]: A premium R&B nightlife experience curated for lovers of slow jams, soulful connection, and unforgettable moments.
+          - generic [ref=e25]:
+            - button "Upcoming Events" [ref=e26] [cursor=pointer]
+            - link "View Gallery" [ref=e27] [cursor=pointer]:
+              - /url: "#/gallery"
+            - link "Join The Community" [ref=e28] [cursor=pointer]:
+              - /url: "#/community"
+        - img [ref=e30]
+      - generic [ref=e33]:
+        - generic [ref=e34]:
+          - paragraph [ref=e35]: THE EXPERIENCE
+          - heading "A Night of Pure R&B Emotion" [level=2] [ref=e36]
+          - paragraph [ref=e37]: RNB & Slow Sessions is a premium nightlife experience created to bring people together through timeless music, deep emotion, and soulful culture. Every session is curated to transport you back to the golden era of slow jams while embracing the energy of modern luxury nightlife.
+          - paragraph [ref=e38]: From the first note to the last dance, we create moments that linger long after the night ends.
+          - link "Discover Our Story →" [ref=e39] [cursor=pointer]:
+            - /url: "#/story"
+        - img "Crowd dancing at RNB & Slow Sessions" [ref=e42]
+      - generic [ref=e44]:
+        - paragraph [ref=e45]: OUR STORY
+        - heading "Born From The Music. Evolved By The Culture." [level=2] [ref=e46]:
+          - generic [ref=e47]: Born
+          - generic [ref=e48]: From
+          - generic [ref=e49]: The
+          - generic [ref=e50]: Music.
+          - generic [ref=e51]: Evolved
+          - generic [ref=e52]: By
+          - generic [ref=e53]: The
+          - generic [ref=e54]: Culture.
+        - generic [ref=e57]:
+          - generic:
+            - paragraph: MAR 2024
+            - paragraph: RNB & Slow Jamz Launches
+          - generic:
+            - paragraph: MAY 2025
+            - paragraph: First Anniversary with DJ Akio
+          - generic:
+            - paragraph: PRESENT
+            - paragraph: RNB & Slow Sessions
+        - paragraph [ref=e58]: Two years. One evolution.
+        - link "Read The Full Story →" [ref=e59] [cursor=pointer]:
+          - /url: "#/story"
+      - generic [ref=e61]:
+        - generic [ref=e62]:
+          - paragraph [ref=e63]: SIGNATURE SESSIONS
+          - heading "Our Annual Experiences" [level=2] [ref=e64]
+          - paragraph [ref=e65]: Five iconic events that define the RNB & Slow Sessions calendar
+        - generic [ref=e66]:
+          - generic [ref=e67] [cursor=pointer]:
+            - generic [ref=e68]:
+              - img "LOVERS & FRIENDS" [ref=e69]
+              - generic [ref=e71]: February
+              - heading "LOVERS & FRIENDS" [level=3] [ref=e72]
+            - generic [ref=e73]:
+              - paragraph [ref=e74]: Our annual Valentine's experience — romantic, nostalgic, and emotionally immersive. A night for couples, singles, and everyone who loves R&B.
+              - link "Learn More →" [ref=e75]:
+                - /url: "#/events"
+          - generic [ref=e76] [cursor=pointer]:
+            - generic [ref=e77]:
+              - img "ANNIVERSARY CELEBRATION" [ref=e78]
+              - generic [ref=e80]: May
+              - heading "ANNIVERSARY CELEBRATION" [level=3] [ref=e81]
+            - generic [ref=e82]:
+              - paragraph [ref=e83]: Celebrating the growth of our community every May. Special guests, iconic DJs, and unforgettable themed experiences.
+              - link "Learn More →" [ref=e84]:
+                - /url: "#/events"
+          - generic [ref=e85] [cursor=pointer]:
+            - generic [ref=e86]:
+              - img "NYE CROSSOVER PARTY" [ref=e87]
+              - generic [ref=e89]: December
+              - heading "NYE CROSSOVER PARTY" [level=3] [ref=e90]
+            - generic [ref=e91]:
+              - paragraph [ref=e92]: Countdown into the new year with elegance, emotion, and the smoothest crossover celebration in nightlife.
+              - link "Learn More →" [ref=e93]:
+                - /url: "#/events"
+          - generic [ref=e94] [cursor=pointer]:
+            - generic [ref=e95]:
+              - img "CITY EDITIONS" [ref=e96]
+              - generic [ref=e98]: Year-round
+              - heading "CITY EDITIONS" [level=3] [ref=e99]
+            - generic [ref=e100]:
+              - paragraph [ref=e101]: Taking the Sessions across China — each city embraces the core identity while adding its own local flavor.
+              - link "Learn More →" [ref=e102]:
+                - /url: "#/events"
+      - generic [ref=e104]:
+        - generic [ref=e105]:
+          - paragraph [ref=e106]: THEMED EXPERIENCES
+          - heading "Curated Nights, Unique Vibes" [level=2] [ref=e107]
+          - paragraph [ref=e108]: Specially themed editions with unique concepts, dress codes, and storytelling
+        - generic [ref=e109]:
+          - generic [ref=e110] [cursor=pointer]:
+            - img "ALL WHITE NIGHTS" [ref=e112]
+            - generic [ref=e114]:
+              - paragraph [ref=e115]: All White Attire
+              - heading "ALL WHITE NIGHTS" [level=3] [ref=e116]
+          - generic [ref=e117] [cursor=pointer]:
+            - img "RED ROOM EDITIONS" [ref=e119]
+            - generic [ref=e121]:
+              - paragraph [ref=e122]: Red & Black
+              - heading "RED ROOM EDITIONS" [level=3] [ref=e123]
+          - generic [ref=e124] [cursor=pointer]:
+            - img "SLOW DANCE SESSIONS" [ref=e126]
+            - generic [ref=e128]:
+              - paragraph [ref=e129]: Elegant Evening
+              - heading "SLOW DANCE SESSIONS" [level=3] [ref=e130]
+          - generic [ref=e131] [cursor=pointer]:
+            - img "VINTAGE LOVE NIGHTS" [ref=e133]
+            - generic [ref=e135]:
+              - paragraph [ref=e136]: Vintage Glamour
+              - heading "VINTAGE LOVE NIGHTS" [level=3] [ref=e137]
+          - generic [ref=e138] [cursor=pointer]:
+            - img "LATE NIGHT CONFESSIONS" [ref=e140]
+            - generic [ref=e142]:
+              - paragraph [ref=e143]: All Black
+              - heading "LATE NIGHT CONFESSIONS" [level=3] [ref=e144]
+          - generic [ref=e145] [cursor=pointer]:
+            - img "90'S R&B EXPERIENCE" [ref=e147]
+            - generic [ref=e149]:
+              - paragraph [ref=e150]: 90's Throwback
+              - heading "90'S R&B EXPERIENCE" [level=3] [ref=e151]
+          - generic [ref=e152] [cursor=pointer]:
+            - img "CANDLELIGHT SESSIONS" [ref=e154]
+            - generic [ref=e156]:
+              - paragraph [ref=e157]: Formal Attire
+              - heading "CANDLELIGHT SESSIONS" [level=3] [ref=e158]
+        - generic [ref=e161]: Scroll to explore
+      - generic [ref=e164]:
+        - generic [ref=e165]:
+          - paragraph [ref=e166]: THE EXPERIENCE
+          - heading "What Awaits You" [level=2] [ref=e167]
+        - generic [ref=e168]:
+          - generic [ref=e169]:
+            - img "LIVE DJ SETS" [ref=e172]
+            - generic [ref=e173]:
+              - heading "LIVE DJ SETS" [level=3] [ref=e174]
+              - paragraph [ref=e175]: World-class DJs spinning the smoothest R&B and slow jams all night long. From classic 90's slow jams to modern R&B anthems, every set is a journey through emotion.
+          - generic [ref=e176]:
+            - img "EMOTIONAL CONNECTION" [ref=e179]
+            - generic [ref=e180]:
+              - heading "EMOTIONAL CONNECTION" [level=3] [ref=e181]
+              - paragraph [ref=e182]: More than a party — it's a space where music creates bonds. Close your eyes, feel the bass, and connect with strangers who become friends through shared nostalgia.
+          - generic [ref=e183]:
+            - img "PREMIUM ATMOSPHERE" [ref=e186]
+            - generic [ref=e187]:
+              - heading "PREMIUM ATMOSPHERE" [level=3] [ref=e188]
+              - paragraph [ref=e189]: Upscale venues with curated aesthetics — red velvet, ambient lighting, vintage decor, and a level of sophistication that elevates every moment.
+          - generic [ref=e190]:
+            - img "FASHION & CULTURE" [ref=e193]
+            - generic [ref=e194]:
+              - heading "FASHION & CULTURE" [level=3] [ref=e195]
+              - paragraph [ref=e196]: A space where style meets soul. Our community brings their best — from vintage R&B inspired looks to modern luxury fashion. Every session is a runway.
+      - generic [ref=e198]:
+        - generic [ref=e199]:
+          - paragraph [ref=e200]: THE LEGACY
+          - heading "Two Years of Unforgettable Moments" [level=2] [ref=e201]
+          - paragraph [ref=e202]: Celebrating the artists, DJs, creatives, and partners who've shaped our journey
+        - generic [ref=e203]:
+          - generic [ref=e204] [cursor=pointer]:
+            - img "DJ AKIO" [ref=e206]
+            - paragraph [ref=e208]: DJ AKIO
+            - paragraph [ref=e209]: Founder of Strictly Soul. The anniversary that changed everything.
+          - generic [ref=e210] [cursor=pointer]:
+            - img "MASTER WEN" [ref=e212]
+            - paragraph [ref=e214]: MASTER WEN
+            - paragraph [ref=e215]: Chinese music influencer and cultural bridge-builder bringing R&B soul to new audiences.
+          - generic [ref=e216] [cursor=pointer]:
+            - img "THE COMMUNITY" [ref=e218]
+            - paragraph [ref=e220]: THE COMMUNITY
+            - paragraph [ref=e221]: International DJs, hosts, creatives, and event partners who've joined the movement.
+        - link "Explore All Collaborations →" [ref=e223] [cursor=pointer]:
+          - /url: "#/story"
+      - generic [ref=e225]:
+        - generic [ref=e226]:
+          - paragraph [ref=e227]: GALLERY
+          - heading "Moments in Motion" [level=2] [ref=e228]
+        - generic [ref=e229]:
+          - generic [ref=e230] [cursor=pointer]:
+            - img "1yr Anniversary crowd moment" [ref=e231]
+            - paragraph [ref=e234]: 1yr Anniversary crowd moment
+          - generic [ref=e235] [cursor=pointer]:
+            - img "Ningbo session crowd" [ref=e236]
+            - paragraph [ref=e239]: Ningbo session crowd
+          - generic [ref=e240] [cursor=pointer]:
+            - img "Anniversary celebration" [ref=e241]
+            - paragraph [ref=e244]: Anniversary celebration
+          - generic [ref=e245] [cursor=pointer]:
+            - img "Slow Jamz atmosphere" [ref=e246]
+            - paragraph [ref=e249]: Slow Jamz atmosphere
+          - generic [ref=e250] [cursor=pointer]:
+            - img "Fashion at the session" [ref=e251]
+            - paragraph [ref=e254]: Fashion at the session
+          - generic [ref=e255] [cursor=pointer]:
+            - img "Dance floor energy" [ref=e256]
+            - paragraph [ref=e259]: Dance floor energy
+        - link "View Full Gallery →" [ref=e261] [cursor=pointer]:
+          - /url: "#/gallery"
+      - generic [ref=e262]:
+        - img "Crowd at RNB & Slow Sessions" [ref=e265]
+        - generic [ref=e268]:
+          - paragraph [ref=e269]: THE VISION
+          - heading "Taking The Sessions Across Asia" [level=2] [ref=e270]
+          - paragraph [ref=e271]: "From our roots in China, RNB & Slow Sessions is building toward a global movement. Our vision: premium R&B nightlife experiences in every major city across Asia — each one maintaining the soul of our brand while embracing local culture."
+          - img "Outdoor event with lights" [ref=e273]
+          - paragraph [ref=e274]: The future is slow. The future is soulful.
+          - link "Join The Movement →" [ref=e275] [cursor=pointer]:
+            - /url: "#/community"
+      - generic [ref=e277]:
+        - generic [ref=e278]:
+          - generic: “
+          - generic [ref=e279]:
+            - paragraph [ref=e280]: “RNB & Slow Sessions isn’t just a party — it’s where I go to feel something real. Every session reminds me why I fell in love with this music.”
+            - paragraph [ref=e281]: — A Session Regular
+        - generic [ref=e283]:
+          - generic [ref=e284]:
+            - heading "Stay in The Loop" [level=3] [ref=e285]
+            - paragraph [ref=e286]: Be the first to know about upcoming sessions, exclusive events, and behind-the-scenes moments.
+          - generic [ref=e288]:
+            - generic [ref=e289]:
+              - textbox "Enter your email" [ref=e290]
+              - button "Subscribe" [ref=e291] [cursor=pointer]
+            - paragraph [ref=e292]: No spam. Only slow jams.
+      - generic [ref=e294]:
+        - paragraph [ref=e295]: Ready to feel something real?
+        - heading "Join The Next Session" [level=2] [ref=e296]
+        - paragraph [ref=e297]: Be part of the movement. Experience the music, the culture, and the community.
+        - generic [ref=e298]:
+          - link "Get Tickets" [ref=e299] [cursor=pointer]:
+            - /url: https://www.sounditent.com
+          - link "Get In Touch" [ref=e300] [cursor=pointer]:
+            - /url: "#/contact"
+  - contentinfo [ref=e301]:
+    - generic [ref=e302]:
+      - generic [ref=e303]:
+        - generic [ref=e304]:
+          - link "RNB & Slow Sessions" [ref=e305] [cursor=pointer]:
+            - /url: "#/"
+            - img "RNB & Slow Sessions" [ref=e306]
+          - paragraph [ref=e307]: A premium R&B nightlife experience curated for lovers of slow jams, soulful connection, and unforgettable moments.
+          - generic [ref=e308]:
+            - link "Instagram" [ref=e309] [cursor=pointer]:
+              - /url: https://instagram.com
+              - img [ref=e310]
+            - link "YouTube" [ref=e313] [cursor=pointer]:
+              - /url: https://youtube.com
+              - img [ref=e314]
+            - link "TikTok" [ref=e317] [cursor=pointer]:
+              - /url: https://tiktok.com
+              - img [ref=e318]
+        - generic [ref=e322]:
+          - heading "Quick Links" [level=4] [ref=e323]
+          - list [ref=e324]:
+            - listitem [ref=e325]:
+              - link "Our Story" [ref=e326] [cursor=pointer]:
+                - /url: "#/story"
+            - listitem [ref=e327]:
+              - link "Events" [ref=e328] [cursor=pointer]:
+                - /url: "#/events"
+            - listitem [ref=e329]:
+              - link "Gallery" [ref=e330] [cursor=pointer]:
+                - /url: "#/gallery"
+            - listitem [ref=e331]:
+              - link "Community" [ref=e332] [cursor=pointer]:
+                - /url: "#/community"
+            - listitem [ref=e333]:
+              - link "Contact" [ref=e334] [cursor=pointer]:
+                - /url: "#/contact"
+        - generic [ref=e335]:
+          - heading "Signature Events" [level=4] [ref=e336]
+          - list [ref=e337]:
+            - listitem [ref=e338]:
+              - link "Lovers & Friends" [ref=e339] [cursor=pointer]:
+                - /url: "#/events"
+            - listitem [ref=e340]:
+              - link "Anniversary Celebration" [ref=e341] [cursor=pointer]:
+                - /url: "#/events"
+            - listitem [ref=e342]:
+              - link "NYE Crossover Party" [ref=e343] [cursor=pointer]:
+                - /url: "#/events"
+            - listitem [ref=e344]:
+              - link "City Editions" [ref=e345] [cursor=pointer]:
+                - /url: "#/events"
+        - generic [ref=e346]:
+          - heading "Contact" [level=4] [ref=e347]
+          - list [ref=e348]:
+            - listitem [ref=e349]: Sound It Entertainment
+            - listitem [ref=e350]:
+              - link "rnbnslowsessions@gmail.com" [ref=e351] [cursor=pointer]:
+                - /url: mailto:rnbnslowsessions@gmail.com
+            - listitem [ref=e352]:
+              - link "+86 191 2131 7942" [ref=e353] [cursor=pointer]:
+                - /url: tel:+8619121317942
+            - listitem [ref=e354]:
+              - link "@rnbn_slowsessions" [ref=e355] [cursor=pointer]:
+                - /url: https://instagram.com/rnbn_slowsessions
+                - text: "@rnbn_slowsessions"
+                - img [ref=e356]
+          - paragraph [ref=e360]:
+            - text: All tickets available at
+            - link "sounditent.com" [ref=e361] [cursor=pointer]:
+              - /url: https://www.sounditent.com
+              - text: sounditent.com
+              - img [ref=e362]
+      - paragraph [ref=e367]: © 2025 RNB & Slow Sessions. A Sound It Entertainment Brand.
+  - navigation [ref=e368]:
+    - generic [ref=e369]:
+      - link "Home" [ref=e370] [cursor=pointer]:
+        - /url: "#/"
+        - img [ref=e371]
+        - generic [ref=e374]: Home
+      - link "Events" [ref=e375] [cursor=pointer]:
+        - /url: "#/events"
+        - img [ref=e376]
+        - generic [ref=e378]: Events
+      - link "Gallery" [ref=e379] [cursor=pointer]:
+        - /url: "#/gallery"
+        - img [ref=e380]
+        - generic [ref=e385]: Gallery
+      - link "About" [ref=e386] [cursor=pointer]:
+        - /url: "#/about"
+        - img [ref=e387]
+        - generic [ref=e389]: About
+      - link "Contact" [ref=e390] [cursor=pointer]:
+        - /url: "#/contact"
+        - img [ref=e391]
+        - generic [ref=e394]: Contact

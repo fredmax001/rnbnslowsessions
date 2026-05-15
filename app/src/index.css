@@ -1,0 +1,279 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Great+Vibes&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+    --primary: 240 5.9% 10%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --ring: 240 5.9% 10%;
+    --radius: 0.5rem;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #050505;
+    color: #F5F5F0;
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cinzel', serif;
+  }
+
+  ::selection {
+    background-color: rgba(210, 31, 31, 0.3);
+    color: #F5F5F0;
+  }
+}
+
+@layer utilities {
+  .font-hero-display {
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.05;
+  }
+
+  .font-h1 {
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    font-size: clamp(2.5rem, 5.5vw, 4.5rem);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+
+  .font-h2 {
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+  }
+
+  .font-h3 {
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    font-size: clamp(1.25rem, 2vw, 1.5rem);
+    line-height: 1.2;
+  }
+
+  .font-body {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: clamp(0.875rem, 1vw, 1rem);
+    line-height: 1.65;
+  }
+
+  .font-body-lg {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: clamp(1rem, 1.25vw, 1.125rem);
+    line-height: 1.6;
+  }
+
+  .font-caption {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: clamp(0.75rem, 0.85vw, 0.8125rem);
+    letter-spacing: 0.02em;
+    line-height: 1.4;
+  }
+
+  .font-script-lg {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(1.5rem, 2.5vw, 2rem);
+    line-height: 1.2;
+  }
+
+  .font-cinzel {
+    font-family: 'Cinzel', serif;
+  }
+
+  .font-space-mono {
+    font-family: 'Space Mono', monospace;
+  }
+
+  .section-pad {
+    padding-top: clamp(4rem, 8vh, 6rem);
+    padding-bottom: clamp(4rem, 8vh, 6rem);
+  }
+
+  .bg-gradient-red-smoke {
+    background: linear-gradient(135deg, rgba(80, 0, 0, 0.15) 0%, rgba(5, 5, 5, 0.95) 50%, rgba(40, 0, 0, 0.1) 100%);
+  }
+
+  .bg-gradient-vinyl {
+    background: linear-gradient(180deg, #0a0a0a 0%, #111 100%);
+  }
+
+  .text-blood-red {
+    color: #D21F1F;
+  }
+
+  .bg-blood-red {
+    background-color: #D21F1F;
+  }
+
+  .text-pure-white {
+    color: #F5F5F0;
+  }
+
+  .text-warm-white {
+    color: #D8D2C8;
+  }
+
+  .bg-off-black {
+    background-color: #0d0d0d;
+  }
+
+  .bg-true-black {
+    background-color: #050505;
+  }
+
+  .bg-vinyl-gray {
+    background-color: #111;
+  }
+
+  .hover\:shadow-red-glow:hover {
+    box-shadow: 0 0 20px rgba(210, 31, 31, 0.3);
+  }
+
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(245, 245, 240, 0.1) transparent;
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: #D21F1F;
+    color: #F5F5F0;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: clamp(0.75rem, 0.9vw, 0.875rem);
+    padding: 0.875rem 1.75rem;
+    transition: all 0.3s ease;
+  }
+
+  .btn-primary:hover {
+    background-color: rgba(210, 31, 31, 0.9);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 20px rgba(210, 31, 31, 0.25);
+  }
+
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: transparent;
+    color: #F5F5F0;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: clamp(0.75rem, 0.9vw, 0.875rem);
+    padding: 0.875rem 1.75rem;
+    border: 1px solid rgba(245, 245, 240, 0.15);
+    transition: all 0.3s ease;
+  }
+
+  .btn-secondary:hover {
+    border-color: rgba(245, 245, 240, 0.3);
+    background-color: rgba(245, 245, 240, 0.05);
+  }
+
+  .text-shadow-glow {
+    text-shadow: 0 0 20px rgba(210, 31, 31, 0.3);
+  }
+
+  .hover\:shadow-card-hover:hover {
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.4);
+  }
+}
+
+@layer components {
+  /* Custom scrollbar for webkit */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(245, 245, 240, 0.1);
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(245, 245, 240, 0.2);
+  }
+
+  /* Video scanlines overlay */
+  .scanlines::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      rgba(0, 0, 0, 0.03) 2px,
+      rgba(0, 0, 0, 0.03) 4px
+    );
+    z-index: 2;
+  }
+
+  /* Card hover effect */
+  .card-hover {
+    @apply border border-pure-white/[0.06] rounded-lg overflow-hidden transition-all;
+    transition-duration: 400ms;
+  }
+
+  .card-hover:hover {
+    @apply border-blood-red/25;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 40px rgba(0,0,0,0.4);
+  }
+}
+
+/* Marquee scrolling animation */
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 25s linear infinite;
+}

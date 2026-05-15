@@ -1,0 +1,95 @@
+- generic [ref=e3]:
+  - generic:
+    - heading "Press question mark to see available shortcut keys" [level=2] [ref=e5]
+    - generic [ref=e10]:
+      - button "Google apps" [ref=e14] [cursor=pointer]:
+        - img [ref=e15]
+      - link "Sign in" [ref=e18] [cursor=pointer]:
+        - /url: https://accounts.google.com/ServiceLogin?service=lh2&passive=1209600&osid=1&continue=https://photos.google.com/share/AF1QipPCLP905cwPQjnKDo2x1qtQndIltONNAp16Sl3tI_y3n7pLHhdJmtyU59w2bsSdRA?key%3DSmlUUFQ4NlVtRmFYUEdZWDZtWGU2QS1fQzQtbHBR&followup=https://photos.google.com/share/AF1QipPCLP905cwPQjnKDo2x1qtQndIltONNAp16Sl3tI_y3n7pLHhdJmtyU59w2bsSdRA?key%3DSmlUUFQ4NlVtRmFYUEdZWDZtWGU2QS1fQzQtbHBR&ec=GAZAHw
+    - main [ref=e20]:
+      - menubar [ref=e22]:
+        - link "Google Photos" [ref=e24] [cursor=pointer]:
+          - /url: ./
+          - generic [ref=e25]:
+            - generic "Google" [ref=e26]
+            - generic [ref=e27]: Photos
+        - generic [ref=e29]:
+          - generic [ref=e31]:
+            - button "Add photos" [ref=e32] [cursor=pointer]:
+              - img [ref=e35]
+            - tooltip [ref=e38]: Add photos
+          - generic [ref=e40]:
+            - button "View activity" [ref=e41] [cursor=pointer]:
+              - img [ref=e44]
+            - tooltip [ref=e47]: View activity
+          - generic [ref=e49]:
+            - button "Save photos" [ref=e50] [cursor=pointer]:
+              - img [ref=e53]
+            - tooltip [ref=e56]: Save photos
+          - generic [ref=e58]:
+            - button "Share" [ref=e59] [cursor=pointer]:
+              - img [ref=e62]
+            - tooltip [ref=e65]: Share
+          - generic [ref=e69]:
+            - button "More options" [ref=e70] [cursor=pointer]:
+              - img [ref=e72]
+            - tooltip [ref=e75]: More options
+      - generic [ref=e78]:
+        - generic [ref=e81]:
+          - generic [ref=e82]:
+            - generic [ref=e83]: 1/3 Edition
+            - generic [ref=e84]:
+              - generic [ref=e86]: Mar 31, 2024
+              - text: ·
+              - generic [ref=e87]: Shared
+          - generic [ref=e89]:
+            - button "Link sharing is on" [ref=e90] [cursor=pointer]:
+              - img [ref=e92]
+            - button "RNB & Slow Sessions (Owner)" [ref=e94] [cursor=pointer]:
+              - img "RNB & Slow Sessions (Owner)" [ref=e95]
+        - generic [ref=e100]:
+          - link "Photo - Portrait - Mar 31, 2024, 5:19:07 PM" [ref=e103] [cursor=pointer]:
+            - /url: ./share/AF1QipPCLP905cwPQjnKDo2x1qtQndIltONNAp16Sl3tI_y3n7pLHhdJmtyU59w2bsSdRA/photo/AF1QipNNzTvERriF0MY6-2azl2KpFKH594SKgRUR_zY0?key=SmlUUFQ4NlVtRmFYUEdZWDZtWGU2QS1fQzQtbHBR
+          - link "Photo - Portrait - Mar 31, 2024, 5:19:10 PM" [ref=e108] [cursor=pointer]:
+            - /url: ./share/AF1QipPCLP905cwPQjnKDo2x1qtQndIltONNAp16Sl3tI_y3n7pLHhdJmtyU59w2bsSdRA/photo/AF1QipMlrYEIbxqN2ajiUgC4F9mzjhsBb9TyLdVyfW1o?key=SmlUUFQ4NlVtRmFYUEdZWDZtWGU2QS1fQzQtbHBR
+          - link "Photo - Portrait - Mar 31, 2024, 6:00:50 PM" [ref=e113] [cursor=pointer]:
+            - /url: ./share/AF1QipPCLP905cwPQjnKDo2x1qtQndIltONNAp16Sl3tI_y3n7pLHhdJmtyU59w2bsSdRA/photo/AF1QipPDySGgHOWvcK5KnWWNlzcQaMcYOy4PBMs3b98E?key=SmlUUFQ4NlVtRmFYUEdZWDZtWGU2QS1fQzQtbHBR
+          - link "Photo - Portrait - Mar 31, 2024, 6:00:52 PM" [ref=e118] [cursor=pointer]:
+            - /url: ./share/AF1QipPCLP905cwPQjnKDo2x1qtQndIltONNAp16Sl3tI_y3n7pLHhdJmtyU59w2bsSdRA/photo/AF1QipNgV-bTc94Xvix0FZi5Mrzu0WRfMvyNyD-l7Ih0?key=SmlUUFQ4NlVtRmFYUEdZWDZtWGU2QS1fQzQtbHBR
+          - link "Photo - Portrait - Mar 31, 2024, 6:00:58 PM" [ref=e123] [cursor=pointer]:
+            - /url: ./share/AF1QipPCLP905cwPQjnKDo2x1qtQndIltONNAp16Sl3tI_y3n7pLHhdJmtyU59w2bsSdRA/photo/AF1QipPwuADZL9fHkFV7dTgr49VDCUKo3LTS6eow9kuG?key=SmlUUFQ4NlVtRmFYUEdZWDZtWGU2QS1fQzQtbHBR
+          - link "Photo - Landscape - Mar 31, 2024, 6:49:15 PM" [ref=e128] [cursor=pointer]:
+            - /url: ./share/AF1QipPCLP905cwPQjnKDo2x1qtQndIltONNAp16Sl3tI_y3n7pLHhdJmtyU59w2bsSdRA/photo/AF1QipPi6xqjPDZzRh3ou8qgl2DOHfXGaUfGWBZF-tae?key=SmlUUFQ4NlVtRmFYUEdZWDZtWGU2QS1fQzQtbHBR
+          - link "Photo - Landscape - Mar 31, 2024, 6:49:17 PM" [ref=e133] [cursor=pointer]:
+            - /url: ./share/AF1QipPCLP905cwPQjnKDo2x1qtQndIltONNAp16Sl3tI_y3n7pLHhdJmtyU59w2bsSdRA/photo/AF1QipPUl-B988VwoOMf9EkB9fvX_DGKTwWYQCNGNZRk?key=SmlUUFQ4NlVtRmFYUEdZWDZtWGU2QS1fQzQtbHBR
+          - link "Photo - Landscape - Mar 31, 2024, 6:49:19 PM" [ref=e138] [cursor=pointer]:
+            - /url: ./share/AF1QipPCLP905cwPQjnKDo2x1qtQndIltONNAp16Sl3tI_y3n7pLHhdJmtyU59w2bsSdRA/photo/AF1QipMKD7lA85bEz7nI-ZeToGw78wFFQ-vY3xPRlprK?key=SmlUUFQ4NlVtRmFYUEdZWDZtWGU2QS1fQzQtbHBR
+          - link "Photo - Landscape - Mar 31, 2024, 6:49:51 PM" [ref=e143] [cursor=pointer]:
+            - /url: ./share/AF1QipPCLP905cwPQjnKDo2x1qtQndIltONNAp16Sl3tI_y3n7pLHhdJmtyU59w2bsSdRA/photo/AF1QipNGbcZUhJTK3wJ-fGj1AbFrplv3LS88YGk_Fqb7?key=SmlUUFQ4NlVtRmFYUEdZWDZtWGU2QS1fQzQtbHBR
+          - link "Photo - Landscape - Mar 31, 2024, 6:49:55 PM" [ref=e148] [cursor=pointer]:
+            - /url: ./share/AF1QipPCLP905cwPQjnKDo2x1qtQndIltONNAp16Sl3tI_y3n7pLHhdJmtyU59w2bsSdRA/photo/AF1QipOm_OfNfmJw0E-qxs_y_q_RWy1lLrNyRvyXLC3W?key=SmlUUFQ4NlVtRmFYUEdZWDZtWGU2QS1fQzQtbHBR
+          - link "Photo - Landscape - Mar 31, 2024, 6:50:20 PM" [ref=e153] [cursor=pointer]:
+            - /url: ./share/AF1QipPCLP905cwPQjnKDo2x1qtQndIltONNAp16Sl3tI_y3n7pLHhdJmtyU59w2bsSdRA/photo/AF1QipObxdjSDaXJYYg9PZpTCoK11OpEeEZJBHv6ICeQ?key=SmlUUFQ4NlVtRmFYUEdZWDZtWGU2QS1fQzQtbHBR
+          - link "Photo - Landscape - Mar 31, 2024, 6:50:37 PM" [ref=e158] [cursor=pointer]:
+            - /url: ./share/AF1QipPCLP905cwPQjnKDo2x1qtQndIltONNAp16Sl3tI_y3n7pLHhdJmtyU59w2bsSdRA/photo/AF1QipMcCMTh4C7YUyYIJFviGPlhCo5iZONR8bIo0yqM?key=SmlUUFQ4NlVtRmFYUEdZWDZtWGU2QS1fQzQtbHBR
+          - link "Photo - Landscape - Mar 31, 2024, 6:50:39 PM" [ref=e163] [cursor=pointer]:
+            - /url: ./share/AF1QipPCLP905cwPQjnKDo2x1qtQndIltONNAp16Sl3tI_y3n7pLHhdJmtyU59w2bsSdRA/photo/AF1QipPAo6ABswo0y8_uEKZfBVg2CavSvn9jSHDtrYag?key=SmlUUFQ4NlVtRmFYUEdZWDZtWGU2QS1fQzQtbHBR
+          - link "Photo - Landscape - Mar 31, 2024, 6:50:48 PM" [ref=e168] [cursor=pointer]:
+            - /url: ./share/AF1QipPCLP905cwPQjnKDo2x1qtQndIltONNAp16Sl3tI_y3n7pLHhdJmtyU59w2bsSdRA/photo/AF1QipNVoJqlOk3moEy4g97Vd1GjiLsqPBV47pkjrWhP?key=SmlUUFQ4NlVtRmFYUEdZWDZtWGU2QS1fQzQtbHBR
+          - link "Photo - Portrait - Mar 31, 2024, 6:51:13 PM" [ref=e173] [cursor=pointer]:
+            - /url: ./share/AF1QipPCLP905cwPQjnKDo2x1qtQndIltONNAp16Sl3tI_y3n7pLHhdJmtyU59w2bsSdRA/photo/AF1QipORIexE2a3CHaLxJn-_ekqs53RGRHnWr5z17yWd?key=SmlUUFQ4NlVtRmFYUEdZWDZtWGU2QS1fQzQtbHBR
+          - link "Photo - Portrait - Mar 31, 2024, 6:52:23 PM" [ref=e178] [cursor=pointer]:
+            - /url: ./share/AF1QipPCLP905cwPQjnKDo2x1qtQndIltONNAp16Sl3tI_y3n7pLHhdJmtyU59w2bsSdRA/photo/AF1QipNNcl1TEwtRZ6wi54iRHicuQcZxaKDBzAXRMceR?key=SmlUUFQ4NlVtRmFYUEdZWDZtWGU2QS1fQzQtbHBR
+          - link "Photo - Portrait - Mar 31, 2024, 6:52:25 PM" [ref=e183] [cursor=pointer]:
+            - /url: ./share/AF1QipPCLP905cwPQjnKDo2x1qtQndIltONNAp16Sl3tI_y3n7pLHhdJmtyU59w2bsSdRA/photo/AF1QipPt0RH7UfkU3LI5WjtHqBpnk1JL8hNIYGJ3aNA5?key=SmlUUFQ4NlVtRmFYUEdZWDZtWGU2QS1fQzQtbHBR
+          - link "Photo - Portrait - Mar 31, 2024, 6:52:30 PM" [ref=e188] [cursor=pointer]:
+            - /url: ./share/AF1QipPCLP905cwPQjnKDo2x1qtQndIltONNAp16Sl3tI_y3n7pLHhdJmtyU59w2bsSdRA/photo/AF1QipPE0XHfMluY7j82So5o7IGxYLeGzOiERDi4vSNt?key=SmlUUFQ4NlVtRmFYUEdZWDZtWGU2QS1fQzQtbHBR
+          - link "Photo - Portrait - Mar 31, 2024, 6:53:30 PM" [ref=e193] [cursor=pointer]:
+            - /url: ./share/AF1QipPCLP905cwPQjnKDo2x1qtQndIltONNAp16Sl3tI_y3n7pLHhdJmtyU59w2bsSdRA/photo/AF1QipOSUTfAT4qgUpsSnvRiIEn2hhWqbr1oO6_kskGi?key=SmlUUFQ4NlVtRmFYUEdZWDZtWGU2QS1fQzQtbHBR
+          - link "Photo - Portrait - Mar 31, 2024, 6:53:35 PM" [ref=e198] [cursor=pointer]:
+            - /url: ./share/AF1QipPCLP905cwPQjnKDo2x1qtQndIltONNAp16Sl3tI_y3n7pLHhdJmtyU59w2bsSdRA/photo/AF1QipNKExs-tkr9hZToHcpoEebSkdrdX1T1jC5fLBQl?key=SmlUUFQ4NlVtRmFYUEdZWDZtWGU2QS1fQzQtbHBR
+      - button "Say something" [ref=e203] [cursor=pointer]:
+        - button "Like" [ref=e204]:
+          - img [ref=e209]
+        - img [ref=e212]
+        - text: Say something

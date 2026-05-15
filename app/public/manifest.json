@@ -1,0 +1,17 @@
+{
+  "name": "RNB & Slow Sessions",
+  "short_name": "RNB & Slow",
+  "description": "Curated R&B experiences across Asia",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+- generic [ref=e24]:
+  - complementary [ref=e25]:
+    - generic [ref=e27]: RNB Admin
+    - navigation [ref=e28]:
+      - link "Dashboard" [ref=e29] [cursor=pointer]:
+        - /url: "#/admin"
+        - img [ref=e30]
+        - text: Dashboard
+      - link "Events" [ref=e35] [cursor=pointer]:
+        - /url: "#/admin/events"
+        - img [ref=e36]
+        - text: Events
+      - link "Gallery" [active] [ref=e38] [cursor=pointer]:
+        - /url: "#/admin/gallery"
+        - img [ref=e39]
+        - text: Gallery
+      - link "Content" [ref=e44] [cursor=pointer]:
+        - /url: "#/admin/content"
+        - img [ref=e45]
+        - text: Content
+      - link "Team" [ref=e48] [cursor=pointer]:
+        - /url: "#/admin/users"
+        - img [ref=e49]
+        - text: Team
+    - generic [ref=e54]:
+      - generic [ref=e56]:
+        - paragraph [ref=e57]: admin
+        - paragraph [ref=e58]: super admin
+      - button "Sign Out" [ref=e59] [cursor=pointer]:
+        - img [ref=e60]
+        - text: Sign Out
+  - generic [ref=e63]:
+    - banner [ref=e64]:
+      - heading "Dashboard" [level=1] [ref=e77]
+      - link "View Website →" [ref=e66] [cursor=pointer]:
+        - /url: /#/
+    - main [ref=e67]:
+      - generic [ref=e78]:
+        - generic [ref=e79]:
+          - heading "Dashboard" [level=2] [ref=e80]
+          - paragraph [ref=e81]: Overview of your site
+        - generic [ref=e82]:
+          - generic [ref=e83]:
+            - generic [ref=e84]:
+              - img [ref=e86]
+              - generic [ref=e88]: Total Events
+            - paragraph [ref=e89]: "0"
+          - generic [ref=e90]:
+            - generic [ref=e91]:
+              - img [ref=e93]
+              - generic [ref=e98]: Gallery Albums
+            - paragraph [ref=e99]: "0"
+          - generic [ref=e100]:
+            - generic [ref=e101]:
+              - img [ref=e103]
+              - generic [ref=e105]: Ticket Link
+            - paragraph [ref=e106]: Not set
+          - generic [ref=e107]:
+            - generic [ref=e108]:
+              - img [ref=e110]
+              - generic [ref=e113]: Active Event
+            - paragraph [ref=e114]: None set

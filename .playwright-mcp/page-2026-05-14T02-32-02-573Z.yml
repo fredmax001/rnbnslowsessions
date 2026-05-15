@@ -1,0 +1,332 @@
+- generic [ref=e3]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - link "RNB & Slow Sessions" [ref=e394] [cursor=pointer]:
+        - /url: "#/"
+        - img "RNB & Slow Sessions" [ref=e395]
+      - generic [ref=e6]:
+        - link "Home" [active] [ref=e7] [cursor=pointer]:
+          - /url: "#/"
+          - text: Home
+        - link "About" [ref=e8] [cursor=pointer]:
+          - /url: "#/about"
+          - text: About
+        - link "Our Story" [ref=e9] [cursor=pointer]:
+          - /url: "#/story"
+          - text: Our Story
+        - link "Events" [ref=e10] [cursor=pointer]:
+          - /url: "#/events"
+          - text: Events
+        - link "Gallery" [ref=e11] [cursor=pointer]:
+          - /url: "#/gallery"
+          - text: Gallery
+        - link "Community" [ref=e12] [cursor=pointer]:
+          - /url: "#/community"
+          - text: Community
+        - link "Contact" [ref=e13] [cursor=pointer]:
+          - /url: "#/contact"
+          - text: Contact
+      - link "Get Tickets" [ref=e14] [cursor=pointer]:
+        - /url: https://www.sounditent.com
+        - text: Get Tickets
+        - img [ref=e15]
+  - main [ref=e19]:
+    - generic [ref=e700]:
+      - generic [ref=e701]:
+        - generic [ref=e704]: PLAY
+        - generic [ref=e705]: 00:00:00:00
+        - generic [ref=e706]:
+          - paragraph [ref=e707]: GALLERY
+          - heading "M o m e n t s i n M o t i o n" [level=1] [ref=e708]:
+            - generic [ref=e709]: M
+            - generic [ref=e710]: o
+            - generic [ref=e711]: m
+            - generic [ref=e712]: e
+            - generic [ref=e713]: "n"
+            - generic [ref=e714]: t
+            - generic [ref=e715]: s
+            - generic [ref=e717]: i
+            - generic [ref=e718]: "n"
+            - generic [ref=e720]: M
+            - generic [ref=e721]: o
+            - generic [ref=e722]: t
+            - generic [ref=e723]: i
+            - generic [ref=e724]: o
+            - generic [ref=e725]: "n"
+          - paragraph [ref=e726]: Visual memories from every session — captured with the soul of vintage film
+      - generic [ref=e731]:
+        - generic [ref=e737]: RNB & SLOW SESSIONS — EVENT RECAP
+        - generic [ref=e739]: PLAY ▶ SP 00:00:00
+        - generic [ref=e740]:
+          - heading "The Sessions Through The Lens" [level=2] [ref=e741]
+          - paragraph [ref=e742]: Every session tells a story. These are the moments that define us.
+          - button "Watch Recap Reel" [ref=e743] [cursor=pointer]:
+            - img [ref=e744]
+            - text: Watch Recap Reel
+      - generic [ref=e747]:
+        - generic [ref=e748]:
+          - paragraph [ref=e749]: VISUAL ARCHIVE
+          - heading "Captured Moments" [level=2] [ref=e750]
+        - generic [ref=e751]:
+          - button "ALL" [ref=e752] [cursor=pointer]: ALL
+          - button "EVENTS" [ref=e754] [cursor=pointer]: EVENTS
+          - button "CROWD" [ref=e755] [cursor=pointer]: CROWD
+          - button "DJS" [ref=e756] [cursor=pointer]: DJS
+          - button "MOMENTS" [ref=e757] [cursor=pointer]: MOMENTS
+        - generic [ref=e758]:
+          - generic [ref=e760] [cursor=pointer]:
+            - img "1yr Anniversary Celebration" [ref=e761]
+            - paragraph [ref=e764]: 1yr Anniversary Celebration
+            - generic [ref=e765]: EVENTS
+          - generic [ref=e767] [cursor=pointer]:
+            - img "Slow Jamz Session" [ref=e768]
+            - paragraph [ref=e771]: Slow Jamz Session
+            - generic [ref=e772]: CROWD
+          - generic [ref=e774] [cursor=pointer]:
+            - img "Ningbo Crowd Vibes" [ref=e775]
+            - paragraph [ref=e778]: Ningbo Crowd Vibes
+            - generic [ref=e779]: CROWD
+          - generic [ref=e781] [cursor=pointer]:
+            - img "Anniversary Night" [ref=e782]
+            - paragraph [ref=e785]: Anniversary Night
+            - generic [ref=e786]: EVENTS
+          - generic [ref=e788] [cursor=pointer]:
+            - img "Fashion & Culture" [ref=e789]
+            - paragraph [ref=e792]: Fashion & Culture
+            - generic [ref=e793]: CROWD
+          - generic [ref=e795] [cursor=pointer]:
+            - img "Dance Floor Magic" [ref=e796]
+            - paragraph [ref=e799]: Dance Floor Magic
+            - generic [ref=e800]: MOMENTS
+          - generic [ref=e802] [cursor=pointer]:
+            - img "Behind the Decks" [ref=e803]
+            - paragraph [ref=e806]: Behind the Decks
+            - generic [ref=e807]: DJS
+          - generic [ref=e809] [cursor=pointer]:
+            - img "Real Connections" [ref=e810]
+            - paragraph [ref=e813]: Real Connections
+            - generic [ref=e814]: MOMENTS
+          - generic [ref=e816] [cursor=pointer]:
+            - img "The Room Was Electric" [ref=e817]
+            - paragraph [ref=e820]: The Room Was Electric
+            - generic [ref=e821]: CROWD
+          - generic [ref=e823] [cursor=pointer]:
+            - img "Under the Lights" [ref=e824]
+            - paragraph [ref=e827]: Under the Lights
+            - generic [ref=e828]: EVENTS
+          - generic [ref=e830] [cursor=pointer]:
+            - img "Session Style" [ref=e831]
+            - paragraph [ref=e834]: Session Style
+            - generic [ref=e835]: CROWD
+          - generic [ref=e837] [cursor=pointer]:
+            - img "DJ Energy" [ref=e838]
+            - paragraph [ref=e841]: DJ Energy
+            - generic [ref=e842]: DJS
+          - generic [ref=e844] [cursor=pointer]:
+            - img "Live Performance" [ref=e845]
+            - paragraph [ref=e848]: Live Performance
+            - generic [ref=e849]: DJS
+          - generic [ref=e851] [cursor=pointer]:
+            - img "Singing Every Word" [ref=e852]
+            - paragraph [ref=e855]: Singing Every Word
+            - generic [ref=e856]: CROWD
+          - generic [ref=e858] [cursor=pointer]:
+            - img "Starry Night Session" [ref=e859]
+            - paragraph [ref=e862]: Starry Night Session
+            - generic [ref=e863]: EVENTS
+          - generic [ref=e865] [cursor=pointer]:
+            - img "The Fashion Was Real" [ref=e866]
+            - paragraph [ref=e869]: The Fashion Was Real
+            - generic [ref=e870]: CROWD
+          - generic [ref=e872] [cursor=pointer]:
+            - img "Pure Emotion" [ref=e873]
+            - paragraph [ref=e876]: Pure Emotion
+            - generic [ref=e877]: MOMENTS
+      - generic [ref=e879]:
+        - generic [ref=e880]:
+          - paragraph [ref=e881]: BEHIND THE SCENES
+          - heading "Polaroid Memories" [level=2] [ref=e882]
+        - generic [ref=e883]:
+          - generic [ref=e884] [cursor=pointer]:
+            - generic:
+              - img "1/3 Edition"
+            - paragraph [ref=e885]: 1/3 Edition
+          - generic [ref=e886] [cursor=pointer]:
+            - generic:
+              - img "Ningbo Session"
+            - paragraph [ref=e887]: Ningbo Session
+          - generic [ref=e888] [cursor=pointer]:
+            - generic:
+              - img "1yr Anniversary"
+            - paragraph [ref=e889]: 1yr Anniversary
+          - generic [ref=e890] [cursor=pointer]:
+            - generic:
+              - img "Slow Jamz Vibes"
+            - paragraph [ref=e891]: Slow Jamz Vibes
+          - generic [ref=e892] [cursor=pointer]:
+            - generic:
+              - img "Crowd Energy"
+            - paragraph [ref=e893]: Crowd Energy
+          - generic [ref=e894] [cursor=pointer]:
+            - generic:
+              - img "Fashion & Soul"
+            - paragraph [ref=e895]: Fashion & Soul
+      - generic [ref=e897]:
+        - generic [ref=e898]:
+          - text: Full Recaps
+          - heading "Event Photo Albums" [level=2] [ref=e899]
+          - paragraph [ref=e900]: Browse complete galleries from every session. Click any album to view the full collection on Google Photos.
+        - generic [ref=e901]:
+          - link "1/3 Edition Early Sessions 1/3 Edition" [ref=e902] [cursor=pointer]:
+            - /url: https://photos.app.goo.gl/xTV6d4FUkZJ4tCgAA
+            - generic [ref=e903]:
+              - img "1/3 Edition" [ref=e904]
+              - img [ref=e907]
+              - generic [ref=e911]:
+                - text: Early Sessions
+                - heading "1/3 Edition" [level=3] [ref=e912]
+          - link "10th Edition Ningbo Ningbo Takeover 10th Edition Ningbo" [ref=e913] [cursor=pointer]:
+            - /url: https://photos.app.goo.gl/NnrfNcv2TXxgy2K19
+            - generic [ref=e914]:
+              - img "10th Edition Ningbo" [ref=e915]
+              - img [ref=e918]
+              - generic [ref=e922]:
+                - text: Ningbo Takeover
+                - heading "10th Edition Ningbo" [level=3] [ref=e923]
+          - link "1yr Anniversary 7th Session Celebration 1yr Anniversary" [ref=e924] [cursor=pointer]:
+            - /url: https://photos.app.goo.gl/UYR3fz1Eph6q5hwB6
+            - generic [ref=e925]:
+              - img "1yr Anniversary" [ref=e926]
+              - img [ref=e929]
+              - generic [ref=e933]:
+                - text: 7th Session Celebration
+                - heading "1yr Anniversary" [level=3] [ref=e934]
+          - link "Lovers & Friends Signature Session Lovers & Friends" [ref=e935] [cursor=pointer]:
+            - /url: https://photos.app.goo.gl/mLHDuGMdK8TLWprF6
+            - generic [ref=e936]:
+              - img "Lovers & Friends" [ref=e937]
+              - img [ref=e940]
+              - generic [ref=e944]:
+                - text: Signature Session
+                - heading "Lovers & Friends" [level=3] [ref=e945]
+          - link "NYE Celebration New Years Eve NYE Celebration" [ref=e946] [cursor=pointer]:
+            - /url: https://photos.app.goo.gl/KqaWyTm57mWJap38A
+            - generic [ref=e947]:
+              - img "NYE Celebration" [ref=e948]
+              - img [ref=e951]
+              - generic [ref=e955]:
+                - text: New Years Eve
+                - heading "NYE Celebration" [level=3] [ref=e956]
+          - link "City Edition Urban Experience City Edition" [ref=e957] [cursor=pointer]:
+            - /url: https://photos.app.goo.gl/mbLrBgJ5rWTArJQC9
+            - generic [ref=e958]:
+              - img "City Edition" [ref=e959]
+              - img [ref=e962]
+              - generic [ref=e966]:
+                - text: Urban Experience
+                - heading "City Edition" [level=3] [ref=e967]
+          - link "All White Nights Themed Experience All White Nights" [ref=e968] [cursor=pointer]:
+            - /url: https://photos.app.goo.gl/AD4HN7DphgQR4D65A
+            - generic [ref=e969]:
+              - img "All White Nights" [ref=e970]
+              - img [ref=e973]
+              - generic [ref=e977]:
+                - text: Themed Experience
+                - heading "All White Nights" [level=3] [ref=e978]
+          - link "Slow Dance Sessions Intimate Vibes Slow Dance Sessions" [ref=e979] [cursor=pointer]:
+            - /url: https://photos.app.goo.gl/Z2Try8o3gBMetHK67
+            - generic [ref=e980]:
+              - img "Slow Dance Sessions" [ref=e981]
+              - img [ref=e984]
+              - generic [ref=e988]:
+                - text: Intimate Vibes
+                - heading "Slow Dance Sessions" [level=3] [ref=e989]
+          - link "Red Room Edition Themed Night Red Room Edition" [ref=e990] [cursor=pointer]:
+            - /url: https://photos.app.goo.gl/DHQygvZvYbpn3E7cA
+            - generic [ref=e991]:
+              - img "Red Room Edition" [ref=e992]
+              - img [ref=e995]
+              - generic [ref=e999]:
+                - text: Themed Night
+                - heading "Red Room Edition" [level=3] [ref=e1000]
+      - generic [ref=e1002]:
+        - heading "Create Your Own Memories" [level=2] [ref=e1003]
+        - paragraph [ref=e1004]: The next session is around the corner. Be there.
+        - generic [ref=e1005]:
+          - link "View Upcoming Events" [ref=e1006] [cursor=pointer]:
+            - /url: "#/events"
+          - link "Join The Community" [ref=e1007] [cursor=pointer]:
+            - /url: "#/community"
+  - contentinfo [ref=e328]:
+    - generic [ref=e329]:
+      - generic [ref=e330]:
+        - generic [ref=e331]:
+          - link "RNB & Slow Sessions" [ref=e332] [cursor=pointer]:
+            - /url: "#/"
+            - img "RNB & Slow Sessions" [ref=e396]
+          - paragraph [ref=e333]: A premium R&B nightlife experience curated for lovers of slow jams, soulful connection, and unforgettable moments.
+          - generic [ref=e334]:
+            - link "Instagram" [ref=e335] [cursor=pointer]:
+              - /url: https://instagram.com
+              - img [ref=e336]
+            - link "YouTube" [ref=e339] [cursor=pointer]:
+              - /url: https://youtube.com
+              - img [ref=e340]
+            - link "TikTok" [ref=e343] [cursor=pointer]:
+              - /url: https://tiktok.com
+              - img [ref=e344]
+        - generic [ref=e348]:
+          - heading "Quick Links" [level=4] [ref=e349]
+          - list [ref=e350]:
+            - listitem [ref=e351]:
+              - link "Our Story" [ref=e352] [cursor=pointer]:
+                - /url: "#/story"
+            - listitem [ref=e353]:
+              - link "Events" [ref=e354] [cursor=pointer]:
+                - /url: "#/events"
+            - listitem [ref=e355]:
+              - link "Gallery" [ref=e356] [cursor=pointer]:
+                - /url: "#/gallery"
+            - listitem [ref=e357]:
+              - link "Community" [ref=e358] [cursor=pointer]:
+                - /url: "#/community"
+            - listitem [ref=e359]:
+              - link "Contact" [ref=e360] [cursor=pointer]:
+                - /url: "#/contact"
+        - generic [ref=e361]:
+          - heading "Signature Events" [level=4] [ref=e362]
+          - list [ref=e363]:
+            - listitem [ref=e364]:
+              - link "Lovers & Friends" [ref=e365] [cursor=pointer]:
+                - /url: "#/events"
+            - listitem [ref=e366]:
+              - link "Anniversary Celebration" [ref=e367] [cursor=pointer]:
+                - /url: "#/events"
+            - listitem [ref=e368]:
+              - link "NYE Crossover Party" [ref=e369] [cursor=pointer]:
+                - /url: "#/events"
+            - listitem [ref=e370]:
+              - link "City Editions" [ref=e371] [cursor=pointer]:
+                - /url: "#/events"
+        - generic [ref=e372]:
+          - heading "Contact" [level=4] [ref=e373]
+          - list [ref=e374]:
+            - listitem [ref=e375]: Sound It Entertainment
+            - listitem [ref=e376]:
+              - link "rnbnslowsessions@gmail.com" [ref=e377] [cursor=pointer]:
+                - /url: mailto:rnbnslowsessions@gmail.com
+            - listitem [ref=e378]:
+              - link "+86 191 2131 7942" [ref=e379] [cursor=pointer]:
+                - /url: tel:+8619121317942
+            - listitem [ref=e380]:
+              - link "@rnbn_slowsessions" [ref=e381] [cursor=pointer]:
+                - /url: https://instagram.com/rnbn_slowsessions
+                - text: "@rnbn_slowsessions"
+                - img [ref=e382]
+          - paragraph [ref=e386]:
+            - text: All tickets available at
+            - link "sounditent.com" [ref=e387] [cursor=pointer]:
+              - /url: https://www.sounditent.com
+              - text: sounditent.com
+              - img [ref=e388]
+      - paragraph [ref=e393]: © 2025 RNB & Slow Sessions. A Sound It Entertainment Brand.

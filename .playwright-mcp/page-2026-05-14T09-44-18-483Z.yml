@@ -1,0 +1,319 @@
+- generic [ref=e3]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - link "RNB & Slow Sessions" [ref=e6] [cursor=pointer]:
+        - /url: "#/"
+        - img "RNB & Slow Sessions" [ref=e7]
+      - generic [ref=e8]:
+        - link "Home" [ref=e9] [cursor=pointer]:
+          - /url: "#/"
+          - text: Home
+        - link "About" [ref=e10] [cursor=pointer]:
+          - /url: "#/about"
+          - text: About
+        - link "Our Story" [ref=e11] [cursor=pointer]:
+          - /url: "#/story"
+          - text: Our Story
+        - link "Events" [ref=e12] [cursor=pointer]:
+          - /url: "#/events"
+          - text: Events
+        - link "Gallery" [ref=e13] [cursor=pointer]:
+          - /url: "#/gallery"
+          - text: Gallery
+        - link "Community" [ref=e14] [cursor=pointer]:
+          - /url: "#/community"
+          - text: Community
+        - link "Contact" [ref=e15] [cursor=pointer]:
+          - /url: "#/contact"
+          - text: Contact
+      - link "Get Tickets" [ref=e16] [cursor=pointer]:
+        - /url: https://www.sounditent.com
+        - text: Get Tickets
+        - img [ref=e17]
+  - main [ref=e21]:
+    - generic [ref=e22]:
+      - generic [ref=e25]:
+        - generic [ref=e26]:
+          - generic [ref=e27]: Upcoming Event
+          - heading "2nd Anniversary" [level=1] [ref=e28]
+          - paragraph [ref=e29]: Join us for an unforgettable night celebrating two years of soulful connections, timeless music, and the community that makes it all possible.
+          - generic [ref=e30]:
+            - generic [ref=e31]:
+              - img [ref=e32]
+              - generic [ref=e34]: May 30, 2026
+            - generic [ref=e35]:
+              - img [ref=e36]
+              - generic [ref=e39]: 8:00 PM
+            - generic [ref=e40]:
+              - img [ref=e41]
+              - generic [ref=e44]: Shanghai
+          - generic [ref=e45]:
+            - link "Get Tickets" [ref=e46] [cursor=pointer]:
+              - /url: https://www.sounditent.com
+              - text: Get Tickets
+              - img [ref=e47]
+            - link "View All Events" [ref=e49] [cursor=pointer]:
+              - /url: "#upcoming-events"
+        - generic [ref=e51]:
+          - paragraph [ref=e52]: Countdown to Event
+          - generic [ref=e53]:
+            - generic [ref=e54]:
+              - generic [ref=e55]:
+                - generic [ref=e56]: "16"
+                - generic [ref=e57]: DAYS
+              - generic [ref=e58]: ":"
+            - generic [ref=e59]:
+              - generic [ref=e60]:
+                - generic [ref=e61]: "02"
+                - generic [ref=e62]: HOURS
+              - generic [ref=e63]: ":"
+            - generic [ref=e64]:
+              - generic [ref=e65]:
+                - generic [ref=e66]: "15"
+                - generic [ref=e67]: MINUTES
+              - generic [ref=e68]: ":"
+            - generic [ref=e70]:
+              - generic [ref=e71]: "41"
+              - generic [ref=e72]: SECONDS
+          - paragraph [ref=e73]: Limited tickets available. Secure your spot.
+      - generic [ref=e75]:
+        - generic [ref=e76]:
+          - generic [ref=e77]:
+            - text: 2026 Calendar
+            - heading "All Events" [level=2] [ref=e78]
+          - paragraph [ref=e79]: Every session tells a story. Find your moment and secure your spot.
+        - generic [ref=e80]:
+          - generic [ref=e81]:
+            - generic [ref=e82]:
+              - img "Lovers & Friends" [ref=e83]
+              - generic [ref=e86]: Sold Out
+              - generic [ref=e88]: Signature
+            - generic [ref=e89]:
+              - generic [ref=e90]:
+                - generic [ref=e91]:
+                  - img [ref=e92]
+                  - text: FEB 14, 2026
+                - generic [ref=e94]:
+                  - img [ref=e95]
+                  - text: Shanghai
+              - heading "Lovers & Friends" [level=3] [ref=e98]
+              - paragraph [ref=e99]: Annual Valentine's experience. Love, music, and soulful connections.
+          - generic [ref=e100]:
+            - generic [ref=e101]:
+              - img "RNB & Slow Sessions" [ref=e102]
+              - generic [ref=e105]: Sold Out
+              - generic [ref=e107]: Signature
+            - generic [ref=e108]:
+              - generic [ref=e109]:
+                - generic [ref=e110]:
+                  - img [ref=e111]
+                  - text: APR 04, 2026
+                - generic [ref=e113]:
+                  - img [ref=e114]
+                  - text: Ningbo
+              - heading "RNB & Slow Sessions" [level=3] [ref=e117]
+              - paragraph [ref=e118]: The signature session that started it all. Pure R&B energy.
+          - generic [ref=e119]:
+            - generic [ref=e120]:
+              - img "2nd Anniversary" [ref=e121]
+              - generic [ref=e124]: On Sale
+              - generic [ref=e126]: Signature
+            - generic [ref=e127]:
+              - generic [ref=e128]:
+                - generic [ref=e129]:
+                  - img [ref=e130]
+                  - text: MAY 30, 2026
+                - generic [ref=e132]:
+                  - img [ref=e133]
+                  - text: Shanghai
+              - heading "2nd Anniversary" [level=3] [ref=e136]
+              - paragraph [ref=e137]: Two years of timeless music and unforgettable moments.
+              - link "Get Tickets" [ref=e138] [cursor=pointer]:
+                - /url: https://www.sounditent.com
+                - text: Get Tickets
+                - img [ref=e139]
+          - generic [ref=e143]:
+            - generic [ref=e144]:
+              - img "Tour — International DJ" [ref=e145]
+              - generic [ref=e148]: Coming Soon
+              - generic [ref=e150]: Tour
+            - generic [ref=e151]:
+              - generic [ref=e152]:
+                - generic [ref=e153]:
+                  - img [ref=e154]
+                  - text: AUG 15, 2026
+                - generic [ref=e156]:
+                  - img [ref=e157]
+                  - text: Shanghai
+              - heading "Tour — International DJ" [level=3] [ref=e160]
+              - paragraph [ref=e161]: International DJ takeover. A night of global sounds.
+          - generic [ref=e162]:
+            - generic [ref=e163]:
+              - img "Tour — International DJ" [ref=e164]
+              - generic [ref=e167]: Coming Soon
+              - generic [ref=e169]: Tour
+            - generic [ref=e170]:
+              - generic [ref=e171]:
+                - generic [ref=e172]:
+                  - img [ref=e173]
+                  - text: AUG 22, 2026
+                - generic [ref=e175]:
+                  - img [ref=e176]
+                  - text: Guangzhou
+              - heading "Tour — International DJ" [level=3] [ref=e179]
+              - paragraph [ref=e180]: The tour continues. Guangzhou edition.
+          - generic [ref=e181]:
+            - generic [ref=e182]:
+              - img "Tour — Hong Kong" [ref=e183]
+              - generic [ref=e186]: Coming Soon
+              - generic [ref=e188]: Tour
+            - generic [ref=e189]:
+              - generic [ref=e190]:
+                - generic [ref=e191]:
+                  - img [ref=e192]
+                  - text: SEP 12, 2026
+                - generic [ref=e194]:
+                  - img [ref=e195]
+                  - text: Hong Kong
+              - heading "Tour — Hong Kong" [level=3] [ref=e198]
+              - paragraph [ref=e199]: Bringing the sessions to Hong Kong. Asia expansion continues.
+          - generic [ref=e200]:
+            - generic [ref=e201]:
+              - img "Upcoming Session" [ref=e202]
+              - generic [ref=e205]: Coming Soon
+              - generic [ref=e207]: Signature
+            - generic [ref=e208]:
+              - generic [ref=e209]:
+                - generic [ref=e210]:
+                  - img [ref=e211]
+                  - text: NOV 2026
+                - generic [ref=e213]:
+                  - img [ref=e214]
+                  - text: Shanghai
+              - heading "Upcoming Session" [level=3] [ref=e217]
+              - paragraph [ref=e218]: Details coming soon. Stay tuned for the next experience.
+          - generic [ref=e219]:
+            - generic [ref=e220]:
+              - img "NYE CrossOver" [ref=e221]
+              - generic [ref=e224]: Coming Soon
+              - generic [ref=e226]: Signature
+            - generic [ref=e227]:
+              - generic [ref=e228]:
+                - generic [ref=e229]:
+                  - img [ref=e230]
+                  - text: DEC 31, 2026
+                - generic [ref=e232]:
+                  - img [ref=e233]
+                  - text: Shanghai
+              - heading "NYE CrossOver" [level=3] [ref=e236]
+              - paragraph [ref=e237]: Countdown into the new year with style, soul, and celebration.
+      - generic [ref=e240]:
+        - generic [ref=e241]:
+          - paragraph [ref=e242]: ASIA EXPANSION
+          - heading "The Vision Goes Global" [level=2] [ref=e243]
+          - paragraph [ref=e244]: Our ambition extends far beyond our home. RNB & Slow Sessions is building toward a pan-Asian presence — bringing premium R&B nightlife to major cities across the continent. Each new city represents a new chapter in our story.
+        - img "Asia expansion map" [ref=e246]
+        - generic [ref=e247]:
+          - generic [ref=e248]:
+            - generic [ref=e249]: SHANGHAI
+            - generic [ref=e250]: ·
+          - generic [ref=e251]:
+            - generic [ref=e252]: BEIJING
+            - generic [ref=e253]: ·
+          - generic [ref=e254]:
+            - generic [ref=e255]: SHENZHEN
+            - generic [ref=e256]: ·
+          - generic [ref=e257]:
+            - generic [ref=e258]: HONG KONG
+            - generic [ref=e259]: ·
+          - generic [ref=e260]:
+            - generic [ref=e261]: TOKYO
+            - generic [ref=e262]: ·
+          - generic [ref=e263]:
+            - generic [ref=e264]: SEOUL
+            - generic [ref=e265]: ·
+          - generic [ref=e266]:
+            - generic [ref=e267]: SINGAPORE
+            - generic [ref=e268]: ·
+          - generic [ref=e270]: BANGKOK
+        - paragraph [ref=e271]: The future is slow.
+      - generic [ref=e273]:
+        - heading "Don't Miss The Next Session" [level=2] [ref=e274]
+        - paragraph [ref=e275]: Every session sells out. Secure your spot early.
+        - link "Get Your Tickets" [ref=e276] [cursor=pointer]:
+          - /url: https://www.sounditent.com
+          - text: Get Your Tickets
+          - img [ref=e277]
+  - contentinfo [ref=e281]:
+    - generic [ref=e282]:
+      - generic [ref=e283]:
+        - generic [ref=e284]:
+          - link "RNB & Slow Sessions" [ref=e285] [cursor=pointer]:
+            - /url: "#/"
+            - img "RNB & Slow Sessions" [ref=e286]
+          - paragraph [ref=e287]: A premium R&B nightlife experience curated for lovers of slow jams, soulful connection, and unforgettable moments.
+          - generic [ref=e288]:
+            - link "Instagram" [ref=e289] [cursor=pointer]:
+              - /url: https://instagram.com
+              - img [ref=e290]
+            - link "YouTube" [ref=e293] [cursor=pointer]:
+              - /url: https://youtube.com
+              - img [ref=e294]
+            - link "TikTok" [ref=e297] [cursor=pointer]:
+              - /url: https://tiktok.com
+              - img [ref=e298]
+        - generic [ref=e302]:
+          - heading "Quick Links" [level=4] [ref=e303]
+          - list [ref=e304]:
+            - listitem [ref=e305]:
+              - link "Our Story" [ref=e306] [cursor=pointer]:
+                - /url: "#/story"
+            - listitem [ref=e307]:
+              - link "Events" [ref=e308] [cursor=pointer]:
+                - /url: "#/events"
+            - listitem [ref=e309]:
+              - link "Gallery" [ref=e310] [cursor=pointer]:
+                - /url: "#/gallery"
+            - listitem [ref=e311]:
+              - link "Community" [ref=e312] [cursor=pointer]:
+                - /url: "#/community"
+            - listitem [ref=e313]:
+              - link "Contact" [ref=e314] [cursor=pointer]:
+                - /url: "#/contact"
+        - generic [ref=e315]:
+          - heading "Signature Events" [level=4] [ref=e316]
+          - list [ref=e317]:
+            - listitem [ref=e318]:
+              - link "Lovers & Friends" [ref=e319] [cursor=pointer]:
+                - /url: "#/events"
+            - listitem [ref=e320]:
+              - link "Anniversary Celebration" [ref=e321] [cursor=pointer]:
+                - /url: "#/events"
+            - listitem [ref=e322]:
+              - link "NYE Crossover Party" [ref=e323] [cursor=pointer]:
+                - /url: "#/events"
+            - listitem [ref=e324]:
+              - link "City Editions" [ref=e325] [cursor=pointer]:
+                - /url: "#/events"
+        - generic [ref=e326]:
+          - heading "Contact" [level=4] [ref=e327]
+          - list [ref=e328]:
+            - listitem [ref=e329]: Sound It Entertainment
+            - listitem [ref=e330]:
+              - link "rnbnslowsessions@gmail.com" [ref=e331] [cursor=pointer]:
+                - /url: mailto:rnbnslowsessions@gmail.com
+            - listitem [ref=e332]:
+              - link "+86 191 2131 7942" [ref=e333] [cursor=pointer]:
+                - /url: tel:+8619121317942
+            - listitem [ref=e334]:
+              - link "@rnbn_slowsessions" [ref=e335] [cursor=pointer]:
+                - /url: https://instagram.com/rnbn_slowsessions
+                - text: "@rnbn_slowsessions"
+                - img [ref=e336]
+          - paragraph [ref=e340]:
+            - text: All tickets available at
+            - link "sounditent.com" [ref=e341] [cursor=pointer]:
+              - /url: https://www.sounditent.com
+              - text: sounditent.com
+              - img [ref=e342]
+      - paragraph [ref=e347]: © 2025 RNB & Slow Sessions. A Sound It Entertainment Brand.

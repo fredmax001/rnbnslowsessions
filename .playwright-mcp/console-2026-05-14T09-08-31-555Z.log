@@ -1,0 +1,5 @@
+[     295ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://rnbnslowsessions.com/#/admin/content:0
+[  917697ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://rnbnslowsessions.com/#/admin/content:0
+[  929063ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://rnbnslowsessions.com/#/admin/events:0
+[  939344ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://rnbnslowsessions.com/api/gallery-albums/all:0
+[  939446ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://rnbnslowsessions.com/#/admin/login:0

@@ -1,0 +1,4 @@
+[     171ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://rnbnslowsessions.com/#/admin/login:0
+[   26916ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://rnbnslowsessions.com/?#/admin/login:0
+[   27065ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://rnbnslowsessions.com/?#/admin/login:0
+[   27598ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://rnbnslowsessions.com/?#/admin/login:0

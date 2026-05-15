@@ -1,0 +1,56 @@
+- generic [ref=e24]:
+  - complementary [ref=e25]:
+    - generic [ref=e27]: RNB Admin
+    - navigation [ref=e28]:
+      - link "Dashboard" [ref=e29] [cursor=pointer]:
+        - /url: "#/admin"
+        - img [ref=e30]
+        - text: Dashboard
+      - link "Events" [active] [ref=e35] [cursor=pointer]:
+        - /url: "#/admin/events"
+        - img [ref=e36]
+        - text: Events
+      - link "Gallery" [ref=e38] [cursor=pointer]:
+        - /url: "#/admin/gallery"
+        - img [ref=e39]
+        - text: Gallery
+      - link "Content" [ref=e44] [cursor=pointer]:
+        - /url: "#/admin/content"
+        - img [ref=e45]
+        - text: Content
+      - link "Team" [ref=e48] [cursor=pointer]:
+        - /url: "#/admin/users"
+        - img [ref=e49]
+        - text: Team
+    - generic [ref=e54]:
+      - generic [ref=e56]:
+        - paragraph [ref=e57]: admin
+        - paragraph [ref=e58]: super admin
+      - button "Sign Out" [ref=e59] [cursor=pointer]:
+        - img [ref=e60]
+        - text: Sign Out
+  - generic [ref=e63]:
+    - banner [ref=e64]:
+      - heading "Events" [level=1] [ref=e115]
+      - link "View Website →" [ref=e66] [cursor=pointer]:
+        - /url: /#/
+    - main [ref=e67]:
+      - generic [ref=e116]:
+        - generic [ref=e117]:
+          - generic [ref=e118]:
+            - heading "Events" [level=2] [ref=e119]
+            - paragraph [ref=e120]: Manage your events and set the active one
+          - button "New Event" [ref=e121] [cursor=pointer]:
+            - img [ref=e122]
+            - text: New Event
+        - table [ref=e125]:
+          - rowgroup [ref=e126]:
+            - row "Event Date Location Status Actions" [ref=e127]:
+              - columnheader "Event" [ref=e128]
+              - columnheader "Date" [ref=e129]
+              - columnheader "Location" [ref=e130]
+              - columnheader "Status" [ref=e131]
+              - columnheader "Actions" [ref=e132]
+          - rowgroup [ref=e133]:
+            - row "No events yet. Create your first event." [ref=e134]:
+              - cell "No events yet. Create your first event." [ref=e135]

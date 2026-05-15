@@ -1,0 +1,70 @@
+- generic [ref=e42]:
+  - complementary [ref=e43]:
+    - generic [ref=e45]: RNB Admin
+    - navigation [ref=e46]:
+      - link "Dashboard" [ref=e47] [cursor=pointer]:
+        - /url: "#/admin"
+        - img [ref=e48]
+        - text: Dashboard
+      - link "Events" [ref=e53] [cursor=pointer]:
+        - /url: "#/admin/events"
+        - img [ref=e54]
+        - text: Events
+      - link "Gallery" [ref=e56] [cursor=pointer]:
+        - /url: "#/admin/gallery"
+        - img [ref=e57]
+        - text: Gallery
+      - link "Content" [ref=e62] [cursor=pointer]:
+        - /url: "#/admin/content"
+        - img [ref=e63]
+        - text: Content
+      - link "Team" [ref=e66] [cursor=pointer]:
+        - /url: "#/admin/users"
+        - img [ref=e67]
+        - text: Team
+    - generic [ref=e72]:
+      - generic [ref=e74]:
+        - paragraph [ref=e75]: admin
+        - paragraph [ref=e76]: super admin
+      - button "Sign Out" [ref=e77] [cursor=pointer]:
+        - img [ref=e78]
+        - text: Sign Out
+  - generic [ref=e81]:
+    - banner [ref=e82]:
+      - heading "Content" [level=1] [ref=e83]
+      - link "View Website →" [ref=e84] [cursor=pointer]:
+        - /url: /#/
+    - main [ref=e85]:
+      - generic [ref=e86]:
+        - generic [ref=e87]:
+          - generic [ref=e88]:
+            - heading "Site Content" [level=2] [ref=e89]
+            - paragraph [ref=e90]: Edit homepage text, ticket links, and global settings
+          - button "Save Changes" [ref=e126] [cursor=pointer]:
+            - img [ref=e92]
+            - text: Save Changes
+        - generic [ref=e96]:
+          - generic [ref=e97]:
+            - generic [ref=e98]:
+              - img [ref=e99]
+              - heading "Homepage" [level=3] [ref=e102]
+            - generic [ref=e103]:
+              - generic [ref=e104]: Hero Title
+              - textbox [ref=e105]: RNB & Slow Sessions
+            - generic [ref=e106]:
+              - generic [ref=e107]: Hero Subtitle
+              - textbox [ref=e108]: A premium R&B nightlife experience curated for lovers of slow jams, soulful connection, and unforgettable moments.
+            - generic [ref=e109]:
+              - generic [ref=e110]: Announcement Banner
+              - textbox "Leave empty to hide" [ref=e111]
+              - paragraph [ref=e112]: Shown at top of homepage. Leave blank to hide.
+          - generic [ref=e113]:
+            - generic [ref=e114]:
+              - img [ref=e115]
+              - heading "Global Settings" [level=3] [ref=e118]
+            - generic [ref=e119]:
+              - generic [ref=e120]: Ticket URL
+              - textbox "https://www.sounditent.com" [ref=e121]: https://newticketlink.com
+            - generic [ref=e122]:
+              - generic [ref=e123]: Ticket Button Text
+              - textbox "Get Tickets" [ref=e124]

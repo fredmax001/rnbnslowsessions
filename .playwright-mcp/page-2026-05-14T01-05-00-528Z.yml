@@ -1,0 +1,163 @@
+- generic [ref=e3]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - link "RNB & Slow Sessions" [ref=e6] [cursor=pointer]:
+        - /url: "#/"
+        - img "RNB & Slow Sessions" [ref=e7]
+      - generic [ref=e8]:
+        - link "Home" [ref=e9] [cursor=pointer]:
+          - /url: "#/"
+          - text: Home
+        - link "About" [ref=e10] [cursor=pointer]:
+          - /url: "#/about"
+          - text: About
+        - link "Our Story" [ref=e11] [cursor=pointer]:
+          - /url: "#/story"
+          - text: Our Story
+        - link "Events" [ref=e12] [cursor=pointer]:
+          - /url: "#/events"
+          - text: Events
+        - link "Gallery" [ref=e13] [cursor=pointer]:
+          - /url: "#/gallery"
+          - text: Gallery
+        - link "Community" [ref=e14] [cursor=pointer]:
+          - /url: "#/community"
+          - text: Community
+        - link "Contact" [ref=e15] [cursor=pointer]:
+          - /url: "#/contact"
+          - text: Contact
+      - link "Get Tickets" [ref=e16] [cursor=pointer]:
+        - /url: https://www.sounditent.com
+        - text: Get Tickets
+        - img [ref=e17]
+  - main [ref=e21]:
+    - generic [ref=e22]:
+      - generic [ref=e25]:
+        - paragraph [ref=e26]: ABOUT US
+        - heading "The People Behind The Movement" [level=1] [ref=e27]:
+          - text: The People Behind
+          - text: The Movement
+        - paragraph [ref=e28]: RNB & Slow Sessions are powered by a dedicated leadership team committed to culture, quality, and long-term growth.
+      - generic [ref=e30]:
+        - img "Fred Max - Founder" [ref=e33]
+        - generic [ref=e34]:
+          - paragraph [ref=e35]: FOUNDER
+          - heading "FRED MAX" [level=2] [ref=e36]
+          - paragraph [ref=e37]: Visionary | Creative Director | Lead DJ
+          - generic [ref=e38]:
+            - paragraph [ref=e39]: Fred Max is the founder of Sound It Entertainment Corporation and the driving force behind Sound It Events and RNB & Slow Sessions. With a strong background in music curation, DJ performance, and event production, he has built Sound It into a recognized cross-cultural nightlife platform in China.
+            - paragraph [ref=e40]: He oversees brand strategy, partnerships, international bookings, creative direction, and overall execution. Known for blending African, R&B, and global sounds seamlessly, Fred Max has positioned Sound It as a bridge between cultures and a growing force in the entertainment space.
+            - paragraph [ref=e41]: His long-term vision includes expanding into festivals, media, and global collaborations.
+          - generic [ref=e44]: Sound It Entertainment Corporation
+      - generic [ref=e46]:
+        - generic [ref=e47]:
+          - paragraph [ref=e48]: SOUND IT LEADERSHIP TEAM
+          - heading "The Minds Behind The Magic" [level=2] [ref=e49]
+          - paragraph [ref=e50]: A dedicated team committed to culture, quality, and long-term growth
+        - generic [ref=e51]:
+          - generic [ref=e52]:
+            - generic [ref=e53]:
+              - img "JAYEL BELFORD" [ref=e54]
+              - generic [ref=e56]:
+                - heading "JAYEL BELFORD" [level=3] [ref=e57]
+                - paragraph [ref=e58]: Co-Founder & Finance Manager
+            - generic [ref=e59]:
+              - paragraph [ref=e60]: Operations | Financial Strategy | Structural Growth
+              - paragraph [ref=e61]: Jayel Belford plays a key leadership role in the company's stability and scalability. As Co-Founder and Finance Manager, he oversees budgeting, financial planning, compliance, and event cost management. His structured financial oversight ensures sustainability, smart expansion, and responsible growth. Jayel is instrumental in maintaining clear operational systems and long-term profitability while supporting the creative vision of the brand. Together with the founder, he helps translate ideas into structured execution.
+          - generic [ref=e62]:
+            - generic [ref=e63]:
+              - img "THEMBI" [ref=e64]
+              - generic [ref=e66]:
+                - heading "THEMBI" [level=3] [ref=e67]
+                - paragraph [ref=e68]: Manager
+            - generic [ref=e69]:
+              - paragraph [ref=e70]: Event Coordination | Logistics | Team Management
+              - paragraph [ref=e71]: Thembi manages the operational flow of Sound It Events and RNB & Slow Sessions. From vendor coordination to team scheduling and event-day supervision, she ensures that every event runs smoothly. Her attention to detail, communication skills, and hands-on coordination allow the brand to deliver high-quality experiences consistently. She bridges communication between performers, venues, and internal teams, making sure every production element aligns.
+          - generic [ref=e72]:
+            - generic [ref=e73]:
+              - img "LYNIQUE" [ref=e74]
+              - generic [ref=e76]:
+                - heading "LYNIQUE" [level=3] [ref=e77]
+                - paragraph [ref=e78]: Official Host
+            - generic [ref=e79]:
+              - paragraph [ref=e80]: Brand Voice | Audience Engagement | Stage Presence
+              - paragraph [ref=e81]: Lynique serves as the official host and energy curator of Sound It events. She brings charisma, professionalism, and audience connection to every stage. Her role extends beyond hosting — she strengthens brand personality, keeps audiences engaged, and ensures each event maintains a dynamic and memorable atmosphere. She represents the voice and energy of the Sound It community.
+      - generic [ref=e83]:
+        - img "Sound It Leadership Team" [ref=e86]
+        - generic [ref=e87]:
+          - generic [ref=e90]: TOGETHER
+          - heading "One Vision. One Sound." [level=3] [ref=e92]
+          - paragraph [ref=e93]: "\"Translating ideas into structured execution — building a bridge between cultures and a growing force in the entertainment space.\""
+  - contentinfo [ref=e94]:
+    - generic [ref=e95]:
+      - generic [ref=e96]:
+        - generic [ref=e97]:
+          - link "RNB & Slow Sessions" [ref=e98] [cursor=pointer]:
+            - /url: "#/"
+            - img "RNB & Slow Sessions" [ref=e99]
+          - paragraph [ref=e100]: A premium R&B nightlife experience curated for lovers of slow jams, soulful connection, and unforgettable moments.
+          - generic [ref=e101]:
+            - link "Instagram" [ref=e102] [cursor=pointer]:
+              - /url: https://instagram.com
+              - img [ref=e103]
+            - link "YouTube" [ref=e106] [cursor=pointer]:
+              - /url: https://youtube.com
+              - img [ref=e107]
+            - link "TikTok" [ref=e110] [cursor=pointer]:
+              - /url: https://tiktok.com
+              - img [ref=e111]
+        - generic [ref=e115]:
+          - heading "Quick Links" [level=4] [ref=e116]
+          - list [ref=e117]:
+            - listitem [ref=e118]:
+              - link "Our Story" [ref=e119] [cursor=pointer]:
+                - /url: "#/story"
+            - listitem [ref=e120]:
+              - link "Events" [ref=e121] [cursor=pointer]:
+                - /url: "#/events"
+            - listitem [ref=e122]:
+              - link "Gallery" [ref=e123] [cursor=pointer]:
+                - /url: "#/gallery"
+            - listitem [ref=e124]:
+              - link "Community" [ref=e125] [cursor=pointer]:
+                - /url: "#/community"
+            - listitem [ref=e126]:
+              - link "Contact" [ref=e127] [cursor=pointer]:
+                - /url: "#/contact"
+        - generic [ref=e128]:
+          - heading "Signature Events" [level=4] [ref=e129]
+          - list [ref=e130]:
+            - listitem [ref=e131]:
+              - link "Lovers & Friends" [ref=e132] [cursor=pointer]:
+                - /url: "#/events"
+            - listitem [ref=e133]:
+              - link "Anniversary Celebration" [ref=e134] [cursor=pointer]:
+                - /url: "#/events"
+            - listitem [ref=e135]:
+              - link "NYE Crossover Party" [ref=e136] [cursor=pointer]:
+                - /url: "#/events"
+            - listitem [ref=e137]:
+              - link "City Editions" [ref=e138] [cursor=pointer]:
+                - /url: "#/events"
+        - generic [ref=e139]:
+          - heading "Contact" [level=4] [ref=e140]
+          - list [ref=e141]:
+            - listitem [ref=e142]: Sound It Entertainment
+            - listitem [ref=e143]:
+              - link "rnbnslowsessions@gmail.com" [ref=e144] [cursor=pointer]:
+                - /url: mailto:rnbnslowsessions@gmail.com
+            - listitem [ref=e145]:
+              - link "+86 191 2131 7942" [ref=e146] [cursor=pointer]:
+                - /url: tel:+8619121317942
+            - listitem [ref=e147]:
+              - link "@rnbn_slowsessions" [ref=e148] [cursor=pointer]:
+                - /url: https://instagram.com/rnbn_slowsessions
+                - text: "@rnbn_slowsessions"
+                - img [ref=e149]
+          - paragraph [ref=e153]:
+            - text: All tickets available at
+            - link "sounditent.com" [ref=e154] [cursor=pointer]:
+              - /url: https://www.sounditent.com
+              - text: sounditent.com
+              - img [ref=e155]
+      - paragraph [ref=e160]: © 2025 RNB & Slow Sessions. A Sound It Entertainment Brand.

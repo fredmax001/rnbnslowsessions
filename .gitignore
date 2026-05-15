@@ -1,0 +1,8 @@
+# Deployment credentials — never commit real secrets
+.env.deploy
+
+# macOS
+.DS_Store
+
+# Playwright MCP debug logs
+.playwright-mcp/

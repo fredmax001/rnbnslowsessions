@@ -1,14 +1,36 @@
 #!/bin/bash
 # Deploy script for RNB & Slow Sessions
-SERVER="72.62.254.251"
-USER="root"
-PASS='${SSHPASS}'
+# 
+# Usage:
+#   1. Copy .env.deploy.example to .env.deploy and fill in your password
+#   2. Run: ./deploy.sh
+#   3. (Recommended long-term) Set up SSH key auth and remove sshpass dependency
+#
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+# Load credentials from .env.deploy if it exists
+if [[ -f "$SCRIPT_DIR/.env.deploy" ]]; then
+  set -a
+  source "$SCRIPT_DIR/.env.deploy"
+  set +a
+fi
+
+SERVER="${DEPLOY_SERVER:-72.62.254.251}"
+USER="${DEPLOY_USER:-root}"
 REMOTE_WEB="/var/www/rnbnslowsessions"
 REMOTE_API="/opt/rnb-admin-api"
-LOCAL_DIST="$(dirname "$0")/app/dist"
-LOCAL_SERVER="$(dirname "$0")/app/server"
+LOCAL_DIST="$SCRIPT_DIR/app/dist"
+LOCAL_SERVER="$SCRIPT_DIR/app/server"
 
-export SSHPASS="$PASS"
+if [[ -z "${SSHPASS:-}" ]]; then
+  echo "Error: SSHPASS is not set."
+  echo "Either export SSHPASS='your-password' or create a .env.deploy file:"
+  echo "  cp .env.deploy.example .env.deploy"
+  echo "Then edit .env.deploy and add your password."
+  exit 1
+fi
 
 echo "=== [1/3] Syncing frontend dist ==="
 sshpass -e rsync -avz --delete \
